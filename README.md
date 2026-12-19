@@ -51,6 +51,9 @@ Every figure comes directly from the vendor's own official pricing page and carr
 - **[Free Time Trackers Compared: Seat Caps & 31-Day Report Windows](https://fairspecs.com/time-tracking/guides/free-time-trackers-real-limits/)**
 - **[Self-Hosted vs. Cloud Time Tracking: Real 3-Year Cost Math](https://fairspecs.com/time-tracking/guides/self-hosted-vs-cloud-time-tracking-cost/)**
 - **[Monthly vs. Annual Time Tracking Billing Markups (15%–50%)](https://fairspecs.com/time-tracking/guides/monthly-vs-annual-time-tracking-markup/)**
+- **[Project Management Real-Cost Calculator (ClickUp, Linear, Notion, monday.com, Asana, Basecamp)](https://fairspecs.com/project-management/)**
+- **[Ultraportable Laptops: Real Configured Cost (16GB/512GB vs 32GB/1TB)](https://fairspecs.com/laptops/)**
+- **[FairSpecs Open Pricing Data Hub (JSON & CSV)](https://fairspecs.com/data/)**
 
 ## How to Cite or Contribute Corrections
 
