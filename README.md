@@ -53,6 +53,11 @@ Every figure comes directly from the vendor's own official pricing page and carr
 - **[Monthly vs. Annual Time Tracking Billing Markups (15%–50%)](https://fairspecs.com/time-tracking/guides/monthly-vs-annual-time-tracking-markup/)**
 - **[Project Management Real-Cost Calculator (ClickUp, Linear, Notion, monday.com, Asana, Basecamp)](https://fairspecs.com/project-management/)**
 - **[Ultraportable Laptops: Real Configured Cost (16GB/512GB vs 32GB/1TB)](https://fairspecs.com/laptops/)**
+- **[Best 3D Printers (2026): Real Day-1 Cost & Multi-Color Audit](https://fairspecs.com/3d-printers/)**
+- **[Best Gaming PCs (2026): Prebuilt Markup Audit](https://fairspecs.com/gaming-pcs/)**
+- **[Best Bang for the Buck (All 12 Categories)](https://fairspecs.com/bang-for-buck/)**
+- **[Best Christmas 2026 Tech Gifts (20 Live-Verified Picks)](https://fairspecs.com/christmas-gifts/)**
+- **[Best Headphones](https://fairspecs.com/headphones/)** · **[Best Mice](https://fairspecs.com/mice/)** · **[Best Phones](https://fairspecs.com/phones/)** · **[Best VPNs, Password Managers & Notes](https://fairspecs.com/apps/)**
 - **[FairSpecs Open Pricing Data Hub (JSON & CSV)](https://fairspecs.com/data/)**
 
 ## How to Cite or Contribute Corrections
