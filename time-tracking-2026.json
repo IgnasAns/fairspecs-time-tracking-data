@@ -1,12 +1,13 @@
 {
-  "dataset": "FairSpecs Verified Time Tracking Pricing Dataset (2026)",
   "source": "https://fairspecs.com/time-tracking/",
   "methodology": "https://fairspecs.com/methodology/",
+  "license": "CC BY 4.0",
+  "checked_at": "2026-12-21",
+  "note": "Published prices without tax unless stated otherwise. Shops change prices often, so check the source before buying.",
   "disclosure": "https://fairspecs.com/disclosure/",
-  "checked_at": "2026-12-18",
   "fx_reference": {
-    "eur_to_usd": 1.08,
-    "date": "2026-12-18"
+    "eur_to_usd": 1.0707,
+    "date": "2026-12-21"
   },
   "products": [
     {
@@ -14,22 +15,17 @@
       "name": "BaseHour",
       "maker": "BaseHour",
       "is_own_product": true,
-      "best_for": "Best €0 unlimited-seat cloud",
       "currency": "EUR",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://basehour.com/pricing",
-      "website_url": "https://basehour.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/basehour/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://basehour.com/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/basehour/",
+      "free_plan": true,
       "free_max_users": null,
-      "free_limits": "Unlimited users, projects, and clients. Timer, timesheet, Google/Outlook calendar sync, CSV & PDF exports, offline desktop/mobile apps, API + 3 webhooks.",
-      "entry_paid_plan": "Team",
-      "entry_annual_per_seat": 5.83,
-      "entry_monthly_per_seat": 6.99,
-      "min_paid_seats": 1,
+      "free_limits": "Unlimited users, projects and clients. Timer, timesheet, calendar, CSV and PDF export, offline apps, API and 3 webhooks. No billable rates or invoices.",
       "monitoring_level": "opt-in",
-      "monitoring_note": "No screenshots or keystroke logging; GPS & kiosk photo capture are opt-in only on Business.",
-      "offline_sync": true,
+      "monitoring_note": "No screenshots or keystroke logging. Business has opt-in GPS, kiosk photos and a report of the apps in front while timers run.",
+      "offline": true,
       "eu_hosting": true,
       "open_source": false,
       "platforms": [
@@ -37,265 +33,208 @@
         "Windows",
         "Linux",
         "Android",
+        "iOS (not in EU App Stores yet)",
         "Chrome / Edge / Firefox extensions"
       ],
-      "gotchas": [
-        "Built by our own team (marked Our product on every page) — smaller third-party integration library than Toggl or Harvest.",
-        "Native offline desktop/mobile apps cover Windows, Linux, and Android; macOS and iOS users rely on the web app.",
-        "Base rates are billed in EUR (VAT included), so USD totals shift slightly with exchange rates (Team €700/yr ≈ $756 at 10 seats)."
+      "limits": [
+        "This is our own product, and its integration list is short: Zapier and Make apps are still marked \"coming soon\".",
+        "There is no Mac app. The iPhone app is not in EU App Stores yet, so EU iPhone users have to use the web app.",
+        "Prices are in euros and include VAT, so the dollar total moves with the exchange rate (Team is €699 a year for 10 seats, about $748)."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Team",
-          "annual_per_seat": 5.83,
-          "monthly_per_seat": 6.99,
+          "per_seat_month_billed_yearly": 5.83,
+          "per_seat_month_billed_monthly": 6.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing"
-          ],
-          "limits": [
-            "Billed in EUR (VAT included); USD equivalents move slightly with FX",
-            "Kiosk-only staff seats billed separately at €1.24/seat/mo"
-          ],
-          "highlights": [
-            "Billable & cost rates, project budgets, and profit tracking",
-            "Client invoicing, timesheet approvals, and locked periods",
-            "Kiosk mode, time off, required fields, and XLSX/branded PDF exports"
           ]
         },
         {
           "name": "Business",
-          "annual_per_seat": 8.33,
-          "monthly_per_seat": 9.99,
+          "per_seat_month_billed_yearly": 8.33,
+          "per_seat_month_billed_monthly": 9.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "1-year audit log retention on Business",
-            "Native offline apps cover Windows, Linux, and Android (Mac/iOS use web app)"
-          ],
-          "highlights": [
-            "Expenses, multi-currency billing, and overtime/pay rules",
-            "Resource scheduling and team capacity planning",
-            "Opt-in GPS/kiosk photo check-ins, 1-year audit log, and priority support"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 5,
-            "formula": "Free plan covers 5 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "10": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 10,
-            "formula": "Free plan covers 10 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "25": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 25,
-            "formula": "Free plan covers 25 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           }
         },
         "billable": {
           "1": {
             "plan": "Team",
-            "annual_native": 70,
-            "annual_usd_eq": 76,
-            "monthly_billing_annual_native": 84,
-            "monthly_billing_annual_usd_eq": 91,
             "billed_seats": 1,
-            "formula": "1 seat × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $76/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 70,
+            "billed_yearly_usd": 75,
+            "billed_monthly": 84,
+            "billed_monthly_usd": 90
           },
           "3": {
             "plan": "Team",
-            "annual_native": 210,
-            "annual_usd_eq": 227,
-            "monthly_billing_annual_native": 252,
-            "monthly_billing_annual_usd_eq": 272,
             "billed_seats": 3,
-            "formula": "3 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $227/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 210,
+            "billed_yearly_usd": 225,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 269
           },
           "5": {
             "plan": "Team",
-            "annual_native": 350,
-            "annual_usd_eq": 378,
-            "monthly_billing_annual_native": 419,
-            "monthly_billing_annual_usd_eq": 453,
             "billed_seats": 5,
-            "formula": "5 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $378/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 350,
+            "billed_yearly_usd": 374,
+            "billed_monthly": 419,
+            "billed_monthly_usd": 449
           },
           "10": {
             "plan": "Team",
-            "annual_native": 700,
-            "annual_usd_eq": 756,
-            "monthly_billing_annual_native": 839,
-            "monthly_billing_annual_usd_eq": 906,
             "billed_seats": 10,
-            "formula": "10 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $756/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 699,
+            "billed_yearly_usd": 748,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 898
           },
           "25": {
             "plan": "Team",
-            "annual_native": 1749,
-            "annual_usd_eq": 1889,
-            "monthly_billing_annual_native": 2097,
-            "monthly_billing_annual_usd_eq": 2265,
             "billed_seats": 25,
-            "formula": "25 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $1,889/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 1748,
+            "billed_yearly_usd": 1871,
+            "billed_monthly": 2097,
+            "billed_monthly_usd": 2245
           }
         },
         "invoicing": {
           "1": {
             "plan": "Team",
-            "annual_native": 70,
-            "annual_usd_eq": 76,
-            "monthly_billing_annual_native": 84,
-            "monthly_billing_annual_usd_eq": 91,
             "billed_seats": 1,
-            "formula": "1 seat × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $76/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 70,
+            "billed_yearly_usd": 75,
+            "billed_monthly": 84,
+            "billed_monthly_usd": 90
           },
           "3": {
             "plan": "Team",
-            "annual_native": 210,
-            "annual_usd_eq": 227,
-            "monthly_billing_annual_native": 252,
-            "monthly_billing_annual_usd_eq": 272,
             "billed_seats": 3,
-            "formula": "3 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $227/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 210,
+            "billed_yearly_usd": 225,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 269
           },
           "5": {
             "plan": "Team",
-            "annual_native": 350,
-            "annual_usd_eq": 378,
-            "monthly_billing_annual_native": 419,
-            "monthly_billing_annual_usd_eq": 453,
             "billed_seats": 5,
-            "formula": "5 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $378/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 350,
+            "billed_yearly_usd": 374,
+            "billed_monthly": 419,
+            "billed_monthly_usd": 449
           },
           "10": {
             "plan": "Team",
-            "annual_native": 700,
-            "annual_usd_eq": 756,
-            "monthly_billing_annual_native": 839,
-            "monthly_billing_annual_usd_eq": 906,
             "billed_seats": 10,
-            "formula": "10 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $756/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 699,
+            "billed_yearly_usd": 748,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 898
           },
           "25": {
             "plan": "Team",
-            "annual_native": 1749,
-            "annual_usd_eq": 1889,
-            "monthly_billing_annual_native": 2097,
-            "monthly_billing_annual_usd_eq": 2265,
             "billed_seats": 25,
-            "formula": "25 seats × €5.83/mo × 12 (Team, annual billing)",
-            "note": "≈ $1,889/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 1748,
+            "billed_yearly_usd": 1871,
+            "billed_monthly": 2097,
+            "billed_monthly_usd": 2245
           }
         },
         "budgets": {
           "1": {
             "plan": "Business",
-            "annual_native": 100,
-            "annual_usd_eq": 108,
-            "monthly_billing_annual_native": 120,
-            "monthly_billing_annual_usd_eq": 129,
             "billed_seats": 1,
-            "formula": "1 seat × €8.33/mo × 12 (Business, annual billing)",
-            "note": "≈ $108/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 100,
+            "billed_yearly_usd": 107,
+            "billed_monthly": 120,
+            "billed_monthly_usd": 128
           },
           "3": {
             "plan": "Business",
-            "annual_native": 300,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 360,
-            "monthly_billing_annual_usd_eq": 388,
             "billed_seats": 3,
-            "formula": "3 seats × €8.33/mo × 12 (Business, annual billing)",
-            "note": "≈ $324/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 300,
+            "billed_yearly_usd": 321,
+            "billed_monthly": 360,
+            "billed_monthly_usd": 385
           },
           "5": {
             "plan": "Business",
-            "annual_native": 500,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 647,
             "billed_seats": 5,
-            "formula": "5 seats × €8.33/mo × 12 (Business, annual billing)",
-            "note": "≈ $540/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 500,
+            "billed_yearly_usd": 535,
+            "billed_monthly": 599,
+            "billed_monthly_usd": 642
           },
           "10": {
             "plan": "Business",
-            "annual_native": 1000,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1199,
-            "monthly_billing_annual_usd_eq": 1295,
             "billed_seats": 10,
-            "formula": "10 seats × €8.33/mo × 12 (Business, annual billing)",
-            "note": "≈ $1,080/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 999,
+            "billed_yearly_usd": 1070,
+            "billed_monthly": 1199,
+            "billed_monthly_usd": 1284
           },
           "25": {
             "plan": "Business",
-            "annual_native": 2499,
-            "annual_usd_eq": 2699,
-            "monthly_billing_annual_native": 2997,
-            "monthly_billing_annual_usd_eq": 3237,
             "billed_seats": 25,
-            "formula": "25 seats × €8.33/mo × 12 (Business, annual billing)",
-            "note": "≈ $2,699/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 2498,
+            "billed_yearly_usd": 2674,
+            "billed_monthly": 2997,
+            "billed_monthly_usd": 3209
           }
         }
       }
@@ -305,23 +244,18 @@
       "name": "Clockify",
       "maker": "CAKE.com",
       "is_own_product": false,
-      "best_for": "Best budget cross-platform SaaS",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://clockify.me/pricing",
-      "website_url": "https://clockify.me",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/clockify/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://clockify.me/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/clockify/",
+      "free_plan": true,
       "free_max_users": 5,
-      "free_limits": "Up to 5 active users. Unlimited projects and tracking, but detailed reports are capped at a 31-day date window, exports are PDF-only, and API calls are limited to 30/hour.",
-      "entry_paid_plan": "Basic",
-      "entry_annual_per_seat": 3.99,
-      "entry_monthly_per_seat": 4.99,
-      "min_paid_seats": 1,
+      "free_limits": "Up to 5 active users with unlimited projects and tracking. Reports cover up to 31 days, exports are PDF only, and the API allows 30 requests an hour.",
       "monitoring_level": "opt-in",
-      "monitoring_note": "Optional screenshots and GPS tracking are off by default and unlocked on Pro ($7.99/seat annual).",
-      "offline_sync": true,
-      "eu_hosting": false,
+      "monitoring_note": "Screenshots, GPS and activity monitoring are optional and only on Pro ($7.99 a seat, annual) and above.",
+      "offline": true,
+      "eu_hosting": true,
       "open_source": false,
       "platforms": [
         "Web",
@@ -332,305 +266,236 @@
         "Android",
         "Browser extensions"
       ],
-      "gotchas": [
-        "Free tier now caps at 5 active users, restricts detailed reports to a 31-day window, exports PDF-only, and throttles API calls to 30/hour.",
-        "Modular 4-tier split doubles your bill fast: moving from Basic ($3.99 = $479/yr for 10 seats) to Pro budgets/expenses ($7.99) hits $959/yr.",
-        "Every active or invited user takes a paid seat — audit inactive invitations before renewal."
+      "limits": [
+        "The free plan stops at 5 active users, shows 31 days of reports, exports PDF only and limits the API to 30 requests an hour.",
+        "Budgets and expenses need Pro, which doubles the Basic bill: $959 a year for 10 seats instead of $479.",
+        "Every active or invited user takes a paid seat, so remove old invitations before you renew."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Basic",
-          "annual_per_seat": 3.99,
-          "monthly_per_seat": 4.99,
+          "per_seat_month_billed_yearly": 3.99,
+          "per_seat_month_billed_monthly": 4.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable"
-          ],
-          "limits": [
-            "Every active or invited workspace user consumes a paid seat",
-            "No client invoicing, timesheet approvals, expenses, or budgets on Basic"
-          ],
-          "highlights": [
-            "Billable rates, CSV & Excel exports, and full report history",
-            "Bulk edits, required fields, templates, time locking, and PIN kiosk"
           ]
         },
         {
           "name": "Standard",
-          "annual_per_seat": 5.49,
-          "monthly_per_seat": 6.99,
+          "per_seat_month_billed_yearly": 5.49,
+          "per_seat_month_billed_monthly": 6.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing"
-          ],
-          "limits": [
-            "No project budgets, expenses, labor cost, or resource scheduling until Pro",
-            "Monthly billing adds 27% ($6.99/mo vs $5.49/mo annual)"
-          ],
-          "highlights": [
-            "Client invoicing, recurring invoices, and QuickBooks sync",
-            "Timesheet approvals, time off, attendance, and manager roles"
           ]
         },
         {
           "name": "Pro",
-          "annual_per_seat": 7.99,
-          "monthly_per_seat": 9.99,
+          "per_seat_month_billed_yearly": 7.99,
+          "per_seat_month_billed_monthly": 9.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "SSO, custom subdomains, and audit logs require Enterprise ($11.99/seat annual)",
-            "Optional screenshots and GPS add clutter if left enabled unnecessarily"
-          ],
-          "highlights": [
-            "Project budgets, forecasting, labor cost, and profit reports",
-            "Expenses, resource scheduling, multi-currency, and opt-in GPS/screenshots"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 5,
-            "formula": "Free plan covers 5 seats for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "10": {
             "plan": "Basic",
-            "annual_native": 479,
-            "annual_usd_eq": 479,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 599,
             "billed_seats": 10,
-            "formula": "10 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 479,
+            "billed_yearly_usd": 479,
+            "billed_monthly": 599,
+            "billed_monthly_usd": 599
           },
           "25": {
             "plan": "Basic",
-            "annual_native": 1197,
-            "annual_usd_eq": 1197,
-            "monthly_billing_annual_native": 1497,
-            "monthly_billing_annual_usd_eq": 1497,
             "billed_seats": 25,
-            "formula": "25 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 1197,
+            "billed_yearly_usd": 1197,
+            "billed_monthly": 1497,
+            "billed_monthly_usd": 1497
           }
         },
         "billable": {
           "1": {
             "plan": "Basic",
-            "annual_native": 48,
-            "annual_usd_eq": 48,
-            "monthly_billing_annual_native": 60,
-            "monthly_billing_annual_usd_eq": 60,
             "billed_seats": 1,
-            "formula": "1 seat × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 48,
+            "billed_yearly_usd": 48,
+            "billed_monthly": 60,
+            "billed_monthly_usd": 60
           },
           "3": {
             "plan": "Basic",
-            "annual_native": 144,
-            "annual_usd_eq": 144,
-            "monthly_billing_annual_native": 180,
-            "monthly_billing_annual_usd_eq": 180,
             "billed_seats": 3,
-            "formula": "3 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 144,
+            "billed_yearly_usd": 144,
+            "billed_monthly": 180,
+            "billed_monthly_usd": 180
           },
           "5": {
             "plan": "Basic",
-            "annual_native": 239,
-            "annual_usd_eq": 239,
-            "monthly_billing_annual_native": 299,
-            "monthly_billing_annual_usd_eq": 299,
             "billed_seats": 5,
-            "formula": "5 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 239,
+            "billed_yearly_usd": 239,
+            "billed_monthly": 299,
+            "billed_monthly_usd": 299
           },
           "10": {
             "plan": "Basic",
-            "annual_native": 479,
-            "annual_usd_eq": 479,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 599,
             "billed_seats": 10,
-            "formula": "10 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 479,
+            "billed_yearly_usd": 479,
+            "billed_monthly": 599,
+            "billed_monthly_usd": 599
           },
           "25": {
             "plan": "Basic",
-            "annual_native": 1197,
-            "annual_usd_eq": 1197,
-            "monthly_billing_annual_native": 1497,
-            "monthly_billing_annual_usd_eq": 1497,
             "billed_seats": 25,
-            "formula": "25 seats × $3.99/mo × 12 (Basic, annual billing)",
-            "note": ""
+            "billed_yearly": 1197,
+            "billed_yearly_usd": 1197,
+            "billed_monthly": 1497,
+            "billed_monthly_usd": 1497
           }
         },
         "invoicing": {
           "1": {
             "plan": "Standard",
-            "annual_native": 66,
-            "annual_usd_eq": 66,
-            "monthly_billing_annual_native": 84,
-            "monthly_billing_annual_usd_eq": 84,
             "billed_seats": 1,
-            "formula": "1 seat × $5.49/mo × 12 (Standard, annual billing)",
-            "note": ""
+            "billed_yearly": 66,
+            "billed_yearly_usd": 66,
+            "billed_monthly": 84,
+            "billed_monthly_usd": 84
           },
           "3": {
             "plan": "Standard",
-            "annual_native": 198,
-            "annual_usd_eq": 198,
-            "monthly_billing_annual_native": 252,
-            "monthly_billing_annual_usd_eq": 252,
             "billed_seats": 3,
-            "formula": "3 seats × $5.49/mo × 12 (Standard, annual billing)",
-            "note": ""
+            "billed_yearly": 198,
+            "billed_yearly_usd": 198,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 252
           },
           "5": {
             "plan": "Standard",
-            "annual_native": 329,
-            "annual_usd_eq": 329,
-            "monthly_billing_annual_native": 419,
-            "monthly_billing_annual_usd_eq": 419,
             "billed_seats": 5,
-            "formula": "5 seats × $5.49/mo × 12 (Standard, annual billing)",
-            "note": ""
+            "billed_yearly": 329,
+            "billed_yearly_usd": 329,
+            "billed_monthly": 419,
+            "billed_monthly_usd": 419
           },
           "10": {
             "plan": "Standard",
-            "annual_native": 659,
-            "annual_usd_eq": 659,
-            "monthly_billing_annual_native": 839,
-            "monthly_billing_annual_usd_eq": 839,
             "billed_seats": 10,
-            "formula": "10 seats × $5.49/mo × 12 (Standard, annual billing)",
-            "note": ""
+            "billed_yearly": 659,
+            "billed_yearly_usd": 659,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 839
           },
           "25": {
             "plan": "Standard",
-            "annual_native": 1647,
-            "annual_usd_eq": 1647,
-            "monthly_billing_annual_native": 2097,
-            "monthly_billing_annual_usd_eq": 2097,
             "billed_seats": 25,
-            "formula": "25 seats × $5.49/mo × 12 (Standard, annual billing)",
-            "note": ""
+            "billed_yearly": 1647,
+            "billed_yearly_usd": 1647,
+            "billed_monthly": 2097,
+            "billed_monthly_usd": 2097
           }
         },
         "budgets": {
           "1": {
             "plan": "Pro",
-            "annual_native": 96,
-            "annual_usd_eq": 96,
-            "monthly_billing_annual_native": 120,
-            "monthly_billing_annual_usd_eq": 120,
             "billed_seats": 1,
-            "formula": "1 seat × $7.99/mo × 12 (Pro, annual billing)",
-            "note": ""
+            "billed_yearly": 96,
+            "billed_yearly_usd": 96,
+            "billed_monthly": 120,
+            "billed_monthly_usd": 120
           },
           "3": {
             "plan": "Pro",
-            "annual_native": 288,
-            "annual_usd_eq": 288,
-            "monthly_billing_annual_native": 360,
-            "monthly_billing_annual_usd_eq": 360,
             "billed_seats": 3,
-            "formula": "3 seats × $7.99/mo × 12 (Pro, annual billing)",
-            "note": ""
+            "billed_yearly": 288,
+            "billed_yearly_usd": 288,
+            "billed_monthly": 360,
+            "billed_monthly_usd": 360
           },
           "5": {
             "plan": "Pro",
-            "annual_native": 479,
-            "annual_usd_eq": 479,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 599,
             "billed_seats": 5,
-            "formula": "5 seats × $7.99/mo × 12 (Pro, annual billing)",
-            "note": ""
+            "billed_yearly": 479,
+            "billed_yearly_usd": 479,
+            "billed_monthly": 599,
+            "billed_monthly_usd": 599
           },
           "10": {
             "plan": "Pro",
-            "annual_native": 959,
-            "annual_usd_eq": 959,
-            "monthly_billing_annual_native": 1199,
-            "monthly_billing_annual_usd_eq": 1199,
             "billed_seats": 10,
-            "formula": "10 seats × $7.99/mo × 12 (Pro, annual billing)",
-            "note": ""
+            "billed_yearly": 959,
+            "billed_yearly_usd": 959,
+            "billed_monthly": 1199,
+            "billed_monthly_usd": 1199
           },
           "25": {
             "plan": "Pro",
-            "annual_native": 2397,
-            "annual_usd_eq": 2397,
-            "monthly_billing_annual_native": 2997,
-            "monthly_billing_annual_usd_eq": 2997,
             "billed_seats": 25,
-            "formula": "25 seats × $7.99/mo × 12 (Pro, annual billing)",
-            "note": ""
+            "billed_yearly": 2397,
+            "billed_yearly_usd": 2397,
+            "billed_monthly": 2997,
+            "billed_monthly_usd": 2997
           }
         }
       }
     },
     {
       "slug": "toggl-track",
-      "name": "Toggl Track",
+      "name": "Toggl",
       "maker": "Toggl",
       "is_own_product": false,
-      "best_for": "Best anti-surveillance timer UX",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://toggl.com/track/pricing/",
-      "website_url": "https://toggl.com/track/",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/toggl-track/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://toggl.com/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/toggl-track/",
+      "free_plan": true,
       "free_max_users": 3,
-      "free_limits": "Up to 3 users. Real-time and manual timers, Google & Outlook calendar integrations, desktop/mobile apps, and personal reports. No billable rates.",
-      "entry_paid_plan": "Starter",
-      "entry_annual_per_seat": 9,
-      "entry_monthly_per_seat": 12,
-      "min_paid_seats": 1,
+      "free_limits": "Up to 3 users and unlimited projects. Timers, calendar, tasks and boards, personal reports, and PDF invoices where you type the amount yourself. No billable rates.",
       "monitoring_level": "none",
-      "monitoring_note": "Explicitly anti-surveillance: no automated screenshots, webcam, or keystroke tracking.",
-      "offline_sync": true,
+      "monitoring_note": "Toggl says it does not monitor employees, take screenshots or record keystrokes. The optional app timeline is private to each person.",
+      "offline": false,
       "eu_hosting": true,
       "open_source": false,
       "platforms": [
@@ -641,260 +506,205 @@
         "Android",
         "Browser extensions"
       ],
-      "gotchas": [
-        "Free tier caps at just 3 users — tighter than Clockify (5), Everhour (5), TimeCamp (unlimited), or BaseHour (Our product, unlimited).",
-        "Approvals, required fields, and profitability sit on Premium ($16/seat annual = $1,920/yr for 10 seats, jumping +50% to $2,880/yr monthly).",
-        "Paid plans bill per assigned license: departing contractors keep billing until an admin removes their seat."
+      "limits": [
+        "The free plan stops at 3 users. Clockify and Everhour allow 5, and TimeCamp, Jibble and BaseHour (our product) have no user cap.",
+        "Approvals, expenses and profitability need Premium: $1,920 a year for 10 seats, or $2,880 if you pay monthly.",
+        "Removing a person does not lower the bill. Toggl’s own guide says an admin has to reduce the license count separately."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Starter",
-          "annual_per_seat": 9,
-          "monthly_per_seat": 12,
+          "per_seat_month_billed_yearly": 9,
+          "per_seat_month_billed_monthly": 12,
           "min_seats": 1,
-          "max_users": 10000,
-          "covers_needs": [
+          "max_users": null,
+          "covers": [
             "basic",
-            "billable"
-          ],
-          "limits": [
-            "Billed per assigned license — vacant seats stay billed until manually removed",
-            "No timesheet approvals, fixed-fee projects, or labor-cost profitability"
-          ],
-          "highlights": [
-            "Billable rates, time estimates & alerts, and timeline view",
-            "Team reporting, tags, milestones, and basic project budgets"
+            "billable",
+            "invoicing"
           ]
         },
         {
           "name": "Premium",
-          "annual_per_seat": 16,
-          "monthly_per_seat": 24,
+          "per_seat_month_billed_yearly": 16,
+          "per_seat_month_billed_monthly": 24,
           "min_seats": 1,
-          "max_users": 10000,
-          "covers_needs": [
+          "max_users": null,
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Monthly billing adds +50% ($24/seat/mo vs $16 annual = $2,880/yr for 10 seats)",
-            "No full native client invoicing workflow (pair with accounting software)"
-          ],
-          "highlights": [
-            "Labor costs, profitability dashboards, and fixed-fee projects",
-            "Timesheet approvals, required fields, historical rates, and Jira/Salesforce sync"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 3 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "Free cap: up to 3 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 720,
-            "monthly_billing_annual_usd_eq": 720,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "10": {
             "plan": "Starter",
-            "annual_native": 1080,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1440,
-            "monthly_billing_annual_usd_eq": 1440,
             "billed_seats": 10,
-            "formula": "10 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1440,
+            "billed_monthly_usd": 1440
           },
           "25": {
             "plan": "Starter",
-            "annual_native": 2700,
-            "annual_usd_eq": 2700,
-            "monthly_billing_annual_native": 3600,
-            "monthly_billing_annual_usd_eq": 3600,
             "billed_seats": 25,
-            "formula": "25 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3600,
+            "billed_monthly_usd": 3600
           }
         },
         "billable": {
           "1": {
             "plan": "Starter",
-            "annual_native": 108,
-            "annual_usd_eq": 108,
-            "monthly_billing_annual_native": 144,
-            "monthly_billing_annual_usd_eq": 144,
             "billed_seats": 1,
-            "formula": "1 seat × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 108,
+            "billed_yearly_usd": 108,
+            "billed_monthly": 144,
+            "billed_monthly_usd": 144
           },
           "3": {
             "plan": "Starter",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 432,
-            "monthly_billing_annual_usd_eq": 432,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 432,
+            "billed_monthly_usd": 432
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 720,
-            "monthly_billing_annual_usd_eq": 720,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "10": {
             "plan": "Starter",
-            "annual_native": 1080,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1440,
-            "monthly_billing_annual_usd_eq": 1440,
             "billed_seats": 10,
-            "formula": "10 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1440,
+            "billed_monthly_usd": 1440
           },
           "25": {
             "plan": "Starter",
-            "annual_native": 2700,
-            "annual_usd_eq": 2700,
-            "monthly_billing_annual_native": 3600,
-            "monthly_billing_annual_usd_eq": 3600,
             "billed_seats": 25,
-            "formula": "25 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3600,
+            "billed_monthly_usd": 3600
           }
         },
         "invoicing": {
           "1": {
-            "plan": "Premium",
-            "annual_native": 192,
-            "annual_usd_eq": 192,
-            "monthly_billing_annual_native": 288,
-            "monthly_billing_annual_usd_eq": 288,
+            "plan": "Starter",
             "billed_seats": 1,
-            "formula": "1 seat × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 108,
+            "billed_yearly_usd": 108,
+            "billed_monthly": 144,
+            "billed_monthly_usd": 144
           },
           "3": {
-            "plan": "Premium",
-            "annual_native": 576,
-            "annual_usd_eq": 576,
-            "monthly_billing_annual_native": 864,
-            "monthly_billing_annual_usd_eq": 864,
+            "plan": "Starter",
             "billed_seats": 3,
-            "formula": "3 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 432,
+            "billed_monthly_usd": 432
           },
           "5": {
-            "plan": "Premium",
-            "annual_native": 960,
-            "annual_usd_eq": 960,
-            "monthly_billing_annual_native": 1440,
-            "monthly_billing_annual_usd_eq": 1440,
+            "plan": "Starter",
             "billed_seats": 5,
-            "formula": "5 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "10": {
-            "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2880,
-            "monthly_billing_annual_usd_eq": 2880,
+            "plan": "Starter",
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1440,
+            "billed_monthly_usd": 1440
           },
           "25": {
-            "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 7200,
-            "monthly_billing_annual_usd_eq": 7200,
+            "plan": "Starter",
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3600,
+            "billed_monthly_usd": 3600
           }
         },
         "budgets": {
           "1": {
             "plan": "Premium",
-            "annual_native": 192,
-            "annual_usd_eq": 192,
-            "monthly_billing_annual_native": 288,
-            "monthly_billing_annual_usd_eq": 288,
             "billed_seats": 1,
-            "formula": "1 seat × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 192,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 288,
+            "billed_monthly_usd": 288
           },
           "3": {
             "plan": "Premium",
-            "annual_native": 576,
-            "annual_usd_eq": 576,
-            "monthly_billing_annual_native": 864,
-            "monthly_billing_annual_usd_eq": 864,
             "billed_seats": 3,
-            "formula": "3 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 576,
+            "billed_yearly_usd": 576,
+            "billed_monthly": 864,
+            "billed_monthly_usd": 864
           },
           "5": {
             "plan": "Premium",
-            "annual_native": 960,
-            "annual_usd_eq": 960,
-            "monthly_billing_annual_native": 1440,
-            "monthly_billing_annual_usd_eq": 1440,
             "billed_seats": 5,
-            "formula": "5 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 960,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1440,
+            "billed_monthly_usd": 1440
           },
           "10": {
             "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2880,
-            "monthly_billing_annual_usd_eq": 2880,
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 1920,
+            "billed_yearly_usd": 1920,
+            "billed_monthly": 2880,
+            "billed_monthly_usd": 2880
           },
           "25": {
             "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 7200,
-            "monthly_billing_annual_usd_eq": 7200,
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 4800,
+            "billed_yearly_usd": 4800,
+            "billed_monthly": 7200,
+            "billed_monthly_usd": 7200
           }
         }
       }
@@ -902,24 +712,19 @@
     {
       "slug": "harvest",
       "name": "Harvest",
-      "maker": "Harvest",
+      "maker": "Harvest (Bending Spoons)",
       "is_own_product": false,
-      "best_for": "Best client invoicing & accounting",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://www.getharvest.com/pricing",
-      "website_url": "https://www.getharvest.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/harvest/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.getharvest.com/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/harvest/",
+      "free_plan": true,
       "free_max_users": 1,
-      "free_limits": "1 seat and 2 active projects max. Includes basic time tracking, expenses, and client invoicing.",
-      "entry_paid_plan": "Teams",
-      "entry_annual_per_seat": 9,
-      "entry_monthly_per_seat": 11,
-      "min_paid_seats": 1,
+      "free_limits": "1 seat and 2 projects. Includes time tracking, expenses and client invoicing. Accounting and payment integrations start on Teams.",
       "monitoring_level": "none",
-      "monitoring_note": "Zero employee surveillance — no screenshots, keystroke logging, or GPS tracking.",
-      "offline_sync": false,
+      "monitoring_note": "No screenshots, keystroke logging or GPS tracking among its listed features.",
+      "offline": true,
       "eu_hosting": false,
       "open_source": false,
       "platforms": [
@@ -930,261 +735,205 @@
         "Android",
         "Browser extensions"
       ],
-      "gotchas": [
-        "Free plan stops at 1 seat and 2 active projects — any 2-person studio or multi-retainer freelancer hits the $9/seat paywall immediately.",
-        "Timesheet approvals and profitability reporting jump to Enterprise ($14/seat annual = $1,680/yr for 10 seats; $2,100/yr monthly).",
-        "Capacity planning is not bundled: adding Harvest Forecast (+$5/person/mo annual) brings a 10-seat agency to $2,280/year."
+      "limits": [
+        "The seat price is only a base rate. Harvest bills extra invoices, projects, clients and tasks by use, so the totals here are the minimum.",
+        "The free plan stops at 1 seat and 2 projects.",
+        "Approvals and profitability need Enterprise ($1,680 a year for 10 seats before usage fees)."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Teams",
-          "annual_per_seat": 9,
-          "monthly_per_seat": 11,
+          "per_seat_month_billed_yearly": 9,
+          "per_seat_month_billed_monthly": 11,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing"
-          ],
-          "limits": [
-            "Approvals, profitability reports, and SAML SSO require Enterprise ($14/seat annual)",
-            "Resource planning (Forecast) is a separate +$5/person/mo annual add-on"
-          ],
-          "highlights": [
-            "Unlimited seats, native client invoicing, and Stripe/PayPal online payments",
-            "Expense tracking, QuickBooks & Xero sync, and Asana/Basecamp/Jira integrations"
           ]
         },
         {
           "name": "Enterprise",
-          "annual_per_seat": 14,
-          "monthly_per_seat": 17.5,
+          "per_seat_month_billed_yearly": 14,
+          "per_seat_month_billed_monthly": 17.5,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Forecast capacity scheduling stays a separate +$5/person/mo annual add-on",
-            "Full agency stack (Enterprise + Forecast) reaches $19/seat annual ($2,280/yr for 10)"
-          ],
-          "highlights": [
-            "Timesheet approvals, project profitability reporting, and custom reports",
-            "SAML SSO, workspace activity logs, and full accounting sync"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 1 user"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Teams",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 396,
+            "billed_monthly_usd": 396
           },
           "5": {
             "plan": "Teams",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 660,
-            "monthly_billing_annual_usd_eq": 660,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 660,
+            "billed_monthly_usd": 660
           },
           "10": {
             "plan": "Teams",
-            "annual_native": 1080,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1320,
-            "monthly_billing_annual_usd_eq": 1320,
             "billed_seats": 10,
-            "formula": "10 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1320,
+            "billed_monthly_usd": 1320
           },
           "25": {
             "plan": "Teams",
-            "annual_native": 2700,
-            "annual_usd_eq": 2700,
-            "monthly_billing_annual_native": 3300,
-            "monthly_billing_annual_usd_eq": 3300,
             "billed_seats": 25,
-            "formula": "25 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3300,
+            "billed_monthly_usd": 3300
           }
         },
         "billable": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 1 user"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Teams",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 396,
+            "billed_monthly_usd": 396
           },
           "5": {
             "plan": "Teams",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 660,
-            "monthly_billing_annual_usd_eq": 660,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 660,
+            "billed_monthly_usd": 660
           },
           "10": {
             "plan": "Teams",
-            "annual_native": 1080,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1320,
-            "monthly_billing_annual_usd_eq": 1320,
             "billed_seats": 10,
-            "formula": "10 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1320,
+            "billed_monthly_usd": 1320
           },
           "25": {
             "plan": "Teams",
-            "annual_native": 2700,
-            "annual_usd_eq": 2700,
-            "monthly_billing_annual_native": 3300,
-            "monthly_billing_annual_usd_eq": 3300,
             "billed_seats": 25,
-            "formula": "25 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3300,
+            "billed_monthly_usd": 3300
           }
         },
         "invoicing": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 1 user"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Teams",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 396,
+            "billed_monthly_usd": 396
           },
           "5": {
             "plan": "Teams",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 660,
-            "monthly_billing_annual_usd_eq": 660,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 660,
+            "billed_monthly_usd": 660
           },
           "10": {
             "plan": "Teams",
-            "annual_native": 1080,
-            "annual_usd_eq": 1080,
-            "monthly_billing_annual_native": 1320,
-            "monthly_billing_annual_usd_eq": 1320,
             "billed_seats": 10,
-            "formula": "10 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 1080,
+            "billed_yearly_usd": 1080,
+            "billed_monthly": 1320,
+            "billed_monthly_usd": 1320
           },
           "25": {
             "plan": "Teams",
-            "annual_native": 2700,
-            "annual_usd_eq": 2700,
-            "monthly_billing_annual_native": 3300,
-            "monthly_billing_annual_usd_eq": 3300,
             "billed_seats": 25,
-            "formula": "25 seats × $9/mo × 12 (Teams, annual billing)",
-            "note": ""
+            "billed_yearly": 2700,
+            "billed_yearly_usd": 2700,
+            "billed_monthly": 3300,
+            "billed_monthly_usd": 3300
           }
         },
         "budgets": {
           "1": {
             "plan": "Enterprise",
-            "annual_native": 168,
-            "annual_usd_eq": 168,
-            "monthly_billing_annual_native": 210,
-            "monthly_billing_annual_usd_eq": 210,
             "billed_seats": 1,
-            "formula": "1 seat × $14/mo × 12 (Enterprise, annual billing)",
-            "note": ""
+            "billed_yearly": 168,
+            "billed_yearly_usd": 168,
+            "billed_monthly": 210,
+            "billed_monthly_usd": 210
           },
           "3": {
             "plan": "Enterprise",
-            "annual_native": 504,
-            "annual_usd_eq": 504,
-            "monthly_billing_annual_native": 630,
-            "monthly_billing_annual_usd_eq": 630,
             "billed_seats": 3,
-            "formula": "3 seats × $14/mo × 12 (Enterprise, annual billing)",
-            "note": ""
+            "billed_yearly": 504,
+            "billed_yearly_usd": 504,
+            "billed_monthly": 630,
+            "billed_monthly_usd": 630
           },
           "5": {
             "plan": "Enterprise",
-            "annual_native": 840,
-            "annual_usd_eq": 840,
-            "monthly_billing_annual_native": 1050,
-            "monthly_billing_annual_usd_eq": 1050,
             "billed_seats": 5,
-            "formula": "5 seats × $14/mo × 12 (Enterprise, annual billing)",
-            "note": ""
+            "billed_yearly": 840,
+            "billed_yearly_usd": 840,
+            "billed_monthly": 1050,
+            "billed_monthly_usd": 1050
           },
           "10": {
             "plan": "Enterprise",
-            "annual_native": 1680,
-            "annual_usd_eq": 1680,
-            "monthly_billing_annual_native": 2100,
-            "monthly_billing_annual_usd_eq": 2100,
             "billed_seats": 10,
-            "formula": "10 seats × $14/mo × 12 (Enterprise, annual billing)",
-            "note": ""
+            "billed_yearly": 1680,
+            "billed_yearly_usd": 1680,
+            "billed_monthly": 2100,
+            "billed_monthly_usd": 2100
           },
           "25": {
             "plan": "Enterprise",
-            "annual_native": 4200,
-            "annual_usd_eq": 4200,
-            "monthly_billing_annual_native": 5250,
-            "monthly_billing_annual_usd_eq": 5250,
             "billed_seats": 25,
-            "formula": "25 seats × $14/mo × 12 (Enterprise, annual billing)",
-            "note": ""
+            "billed_yearly": 4200,
+            "billed_yearly_usd": 4200,
+            "billed_monthly": 5250,
+            "billed_monthly_usd": 5250
           }
         }
       }
@@ -1194,264 +943,213 @@
       "name": "Everhour",
       "maker": "Everhour",
       "is_own_product": false,
-      "best_for": "Best native Asana/ClickUp embed",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://everhour.com/pricing",
-      "website_url": "https://everhour.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/everhour/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://everhour.com/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/everhour/",
+      "free_plan": true,
       "free_max_users": 5,
-      "free_limits": "Up to 5 seats. Basic standalone time tracking, projects, and reports — no native PM integrations (Asana/ClickUp/Jira) and no financial/invoicing metrics.",
-      "entry_paid_plan": "Team",
-      "entry_annual_per_seat": 8.5,
-      "entry_monthly_per_seat": 10,
-      "min_paid_seats": 5,
+      "free_limits": "Up to 5 seats. Time tracking, projects, tasks, reports and export. No integrations, budgets or invoicing.",
       "monitoring_level": "opt-in",
-      "monitoring_note": "Optional screenshots exist on Team, off by default; built primarily for PM-embedded project tracking.",
-      "offline_sync": false,
+      "monitoring_note": "Optional screenshots through a separate app for Mac and Windows.",
+      "offline": false,
       "eu_hosting": false,
       "open_source": false,
       "platforms": [
         "Web",
+        "macOS",
         "iOS",
+        "Android",
         "Browser extensions"
       ],
-      "gotchas": [
-        "Strict 5-seat paid minimum on Team: a solo user or 2-person shop pays $510/yr annual ($600 monthly) — $21.25/person/mo for two people.",
-        "Free tier (up to 5 seats) strips out native Asana/ClickUp/Jira embeds and all financial metrics — removing Everhour’s core value.",
-        "No native desktop apps (Windows/macOS/Linux) and no Android app; daily tracking relies on browser extensions and web UI."
+      "limits": [
+        "Team has a 5-seat minimum, so 2 people pay $510 a year ($600 on monthly billing), or $21.25 per person a month.",
+        "The free plan (up to 5 seats) has no integrations, budgets or invoicing.",
+        "Everhour says its apps need an internet connection to start and stop timers."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Team",
-          "annual_per_seat": 8.5,
-          "monthly_per_seat": 10,
+          "per_seat_month_billed_yearly": 8.5,
+          "per_seat_month_billed_monthly": 10,
           "min_seats": 5,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Strict 5-seat paid floor: 1–4 users still pay $510/yr annual ($600/yr monthly)",
-            "No native Windows, macOS, Linux, or Android apps (web, iOS, and extensions)"
-          ],
-          "highlights": [
-            "Two-way native embeds inside Asana, ClickUp, Jira, Trello, Basecamp & GitHub",
-            "All-in-one tier: budgets, billable rates, expenses, invoicing, approvals & SSO"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 5,
-            "formula": "Free plan covers 5 seats for this need",
-            "note": "Free cap: up to 5 users"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "10": {
             "plan": "Team",
-            "annual_native": 1020,
-            "annual_usd_eq": 1020,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 10,
-            "formula": "10 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 1020,
+            "billed_yearly_usd": 1020,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "25": {
             "plan": "Team",
-            "annual_native": 2550,
-            "annual_usd_eq": 2550,
-            "monthly_billing_annual_native": 3000,
-            "monthly_billing_annual_usd_eq": 3000,
             "billed_seats": 25,
-            "formula": "25 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 2550,
+            "billed_yearly_usd": 2550,
+            "billed_monthly": 3000,
+            "billed_monthly_usd": 3000
           }
         },
         "billable": {
           "1": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "3": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "5": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "10": {
             "plan": "Team",
-            "annual_native": 1020,
-            "annual_usd_eq": 1020,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 10,
-            "formula": "10 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 1020,
+            "billed_yearly_usd": 1020,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "25": {
             "plan": "Team",
-            "annual_native": 2550,
-            "annual_usd_eq": 2550,
-            "monthly_billing_annual_native": 3000,
-            "monthly_billing_annual_usd_eq": 3000,
             "billed_seats": 25,
-            "formula": "25 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 2550,
+            "billed_yearly_usd": 2550,
+            "billed_monthly": 3000,
+            "billed_monthly_usd": 3000
           }
         },
         "invoicing": {
           "1": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "3": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "5": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "10": {
             "plan": "Team",
-            "annual_native": 1020,
-            "annual_usd_eq": 1020,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 10,
-            "formula": "10 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 1020,
+            "billed_yearly_usd": 1020,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "25": {
             "plan": "Team",
-            "annual_native": 2550,
-            "annual_usd_eq": 2550,
-            "monthly_billing_annual_native": 3000,
-            "monthly_billing_annual_usd_eq": 3000,
             "billed_seats": 25,
-            "formula": "25 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 2550,
+            "billed_yearly_usd": 2550,
+            "billed_monthly": 3000,
+            "billed_monthly_usd": 3000
           }
         },
         "budgets": {
           "1": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "3": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": "5-seat paid minimum (you pay for 5 seats)"
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "5": {
             "plan": "Team",
-            "annual_native": 510,
-            "annual_usd_eq": 510,
-            "monthly_billing_annual_native": 600,
-            "monthly_billing_annual_usd_eq": 600,
             "billed_seats": 5,
-            "formula": "5 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 510,
+            "billed_yearly_usd": 510,
+            "billed_monthly": 600,
+            "billed_monthly_usd": 600
           },
           "10": {
             "plan": "Team",
-            "annual_native": 1020,
-            "annual_usd_eq": 1020,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 10,
-            "formula": "10 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 1020,
+            "billed_yearly_usd": 1020,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "25": {
             "plan": "Team",
-            "annual_native": 2550,
-            "annual_usd_eq": 2550,
-            "monthly_billing_annual_native": 3000,
-            "monthly_billing_annual_usd_eq": 3000,
             "billed_seats": 25,
-            "formula": "25 seats × $8.50/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 2550,
+            "billed_yearly_usd": 2550,
+            "billed_monthly": 3000,
+            "billed_monthly_usd": 3000
           }
         }
       }
@@ -1459,24 +1157,19 @@
     {
       "slug": "timely",
       "name": "Timely",
-      "maker": "Memory AS",
+      "maker": "Timely AS",
       "is_own_product": false,
-      "best_for": "Best automatic background capture",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://timelyapp.com/pricing",
-      "website_url": "https://timelyapp.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/timely/",
-      "free_tier_available": false,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.timely.com/pricing/",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/timely/",
+      "free_plan": false,
       "free_max_users": 0,
-      "free_limits": "No free plan. 14-day free trial only.",
-      "entry_paid_plan": "Starter",
-      "entry_annual_per_seat": 9,
-      "entry_monthly_per_seat": 11,
-      "min_paid_seats": 1,
+      "free_limits": "No free plan. 14-day free trial without a credit card.",
       "monitoring_level": "none",
-      "monitoring_note": "Background Memory capture stays private to each employee — managers never see raw screen activity or screenshots.",
-      "offline_sync": true,
+      "monitoring_note": "The Memory tracker records app and document activity, but the timeline is private to each person. No screenshots listed.",
+      "offline": false,
       "eu_hosting": true,
       "open_source": false,
       "platforms": [
@@ -1486,281 +1179,217 @@
         "iOS",
         "Android"
       ],
-      "gotchas": [
-        "No free tier at all — only a 14-day trial before recurring billing starts at $108/yr per seat.",
-        "Starter ($9/seat annual) enforces hard caps of 5 users and 20 projects: adding user #6 jumps annual cost from $540 to $1,152 overnight (2.1×).",
-        "Task management costs an extra +$5/user/mo on top of base plans (+$600/yr for 10 seats), and seat #51 forces a jump to $22/seat Unlimited."
+      "limits": [
+        "There is no free plan, only a 14-day trial. One seat costs $108 a year.",
+        "Starter stops at 5 users and 20 projects. Going from 5 to 6 people raises the bill from $540 to $1,152 a year.",
+        "Tasks adds from $5 per user a month ($600 a year for 10 seats), and user 51 moves everyone to the $22 plan."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Starter",
-          "annual_per_seat": 9,
-          "monthly_per_seat": 11,
+          "per_seat_month_billed_yearly": 9,
+          "per_seat_month_billed_monthly": 11,
           "min_seats": 1,
           "max_users": 5,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable"
-          ],
-          "limits": [
-            "Hard cap of 5 users and 20 projects — seat #6 forces $16/seat Premium",
-            "Tasks module is sold separately at +$5/user/mo on every tier"
-          ],
-          "highlights": [
-            "Automatic private Memory tracker across desktop and web activity",
-            "AI-assisted draft timesheets, billable rates, and up to 3 teams"
           ]
         },
         {
           "name": "Premium",
-          "annual_per_seat": 16,
-          "monthly_per_seat": 20,
+          "per_seat_month_billed_yearly": 16,
+          "per_seat_month_billed_monthly": 20,
           "min_seats": 1,
           "max_users": 50,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Hard cap of 50 users — seat #51 jumps to Unlimited ($22/seat annual)",
-            "Tasks module remains a +$5/user/mo add-on on top of $16/seat"
-          ],
-          "highlights": [
-            "Unlimited projects, project budgets, recurring budgets & planned vs logged",
-            "Team capacity views, QuickBooks/Xero sync, and locked hours"
           ]
         },
         {
           "name": "Unlimited",
-          "annual_per_seat": 22,
-          "monthly_per_seat": 28,
+          "per_seat_month_billed_yearly": 22,
+          "per_seat_month_billed_monthly": 28,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Tasks add-on still priced separately (+$5/user/mo)",
-            "Monthly billing reaches $28/seat/mo ($3,360/yr per 10 seats)"
-          ],
-          "highlights": [
-            "Unlimited users, teams, and projects with no seat ceiling",
-            "Individual capacity planning, overtime tracking, and priority support"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Starter",
-            "annual_native": 108,
-            "annual_usd_eq": 108,
-            "monthly_billing_annual_native": 132,
-            "monthly_billing_annual_usd_eq": 132,
             "billed_seats": 1,
-            "formula": "1 seat × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 108,
+            "billed_yearly_usd": 108,
+            "billed_monthly": 132,
+            "billed_monthly_usd": 132
           },
           "3": {
             "plan": "Starter",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 396,
+            "billed_monthly_usd": 396
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 660,
-            "monthly_billing_annual_usd_eq": 660,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 660,
+            "billed_monthly_usd": 660
           },
           "10": {
             "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2400,
-            "monthly_billing_annual_usd_eq": 2400,
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": "Starter caps at 5 users — bumped to Premium"
+            "billed_yearly": 1920,
+            "billed_yearly_usd": 1920,
+            "billed_monthly": 2400,
+            "billed_monthly_usd": 2400
           },
           "25": {
             "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 6000,
-            "monthly_billing_annual_usd_eq": 6000,
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": "Starter caps at 5 users — bumped to Premium"
+            "billed_yearly": 4800,
+            "billed_yearly_usd": 4800,
+            "billed_monthly": 6000,
+            "billed_monthly_usd": 6000
           }
         },
         "billable": {
           "1": {
             "plan": "Starter",
-            "annual_native": 108,
-            "annual_usd_eq": 108,
-            "monthly_billing_annual_native": 132,
-            "monthly_billing_annual_usd_eq": 132,
             "billed_seats": 1,
-            "formula": "1 seat × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 108,
+            "billed_yearly_usd": 108,
+            "billed_monthly": 132,
+            "billed_monthly_usd": 132
           },
           "3": {
             "plan": "Starter",
-            "annual_native": 324,
-            "annual_usd_eq": 324,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
             "billed_seats": 3,
-            "formula": "3 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 324,
+            "billed_yearly_usd": 324,
+            "billed_monthly": 396,
+            "billed_monthly_usd": 396
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 540,
-            "annual_usd_eq": 540,
-            "monthly_billing_annual_native": 660,
-            "monthly_billing_annual_usd_eq": 660,
             "billed_seats": 5,
-            "formula": "5 seats × $9/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 540,
+            "billed_yearly_usd": 540,
+            "billed_monthly": 660,
+            "billed_monthly_usd": 660
           },
           "10": {
             "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2400,
-            "monthly_billing_annual_usd_eq": 2400,
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": "Starter caps at 5 users — bumped to Premium"
+            "billed_yearly": 1920,
+            "billed_yearly_usd": 1920,
+            "billed_monthly": 2400,
+            "billed_monthly_usd": 2400
           },
           "25": {
             "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 6000,
-            "monthly_billing_annual_usd_eq": 6000,
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": "Starter caps at 5 users — bumped to Premium"
+            "billed_yearly": 4800,
+            "billed_yearly_usd": 4800,
+            "billed_monthly": 6000,
+            "billed_monthly_usd": 6000
           }
         },
         "invoicing": {
           "1": {
             "plan": "Premium",
-            "annual_native": 192,
-            "annual_usd_eq": 192,
-            "monthly_billing_annual_native": 240,
-            "monthly_billing_annual_usd_eq": 240,
             "billed_seats": 1,
-            "formula": "1 seat × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 192,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 240,
+            "billed_monthly_usd": 240
           },
           "3": {
             "plan": "Premium",
-            "annual_native": 576,
-            "annual_usd_eq": 576,
-            "monthly_billing_annual_native": 720,
-            "monthly_billing_annual_usd_eq": 720,
             "billed_seats": 3,
-            "formula": "3 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 576,
+            "billed_yearly_usd": 576,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "5": {
             "plan": "Premium",
-            "annual_native": 960,
-            "annual_usd_eq": 960,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 5,
-            "formula": "5 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 960,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "10": {
             "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2400,
-            "monthly_billing_annual_usd_eq": 2400,
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 1920,
+            "billed_yearly_usd": 1920,
+            "billed_monthly": 2400,
+            "billed_monthly_usd": 2400
           },
           "25": {
             "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 6000,
-            "monthly_billing_annual_usd_eq": 6000,
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 4800,
+            "billed_yearly_usd": 4800,
+            "billed_monthly": 6000,
+            "billed_monthly_usd": 6000
           }
         },
         "budgets": {
           "1": {
             "plan": "Premium",
-            "annual_native": 192,
-            "annual_usd_eq": 192,
-            "monthly_billing_annual_native": 240,
-            "monthly_billing_annual_usd_eq": 240,
             "billed_seats": 1,
-            "formula": "1 seat × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 192,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 240,
+            "billed_monthly_usd": 240
           },
           "3": {
             "plan": "Premium",
-            "annual_native": 576,
-            "annual_usd_eq": 576,
-            "monthly_billing_annual_native": 720,
-            "monthly_billing_annual_usd_eq": 720,
             "billed_seats": 3,
-            "formula": "3 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 576,
+            "billed_yearly_usd": 576,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "5": {
             "plan": "Premium",
-            "annual_native": 960,
-            "annual_usd_eq": 960,
-            "monthly_billing_annual_native": 1200,
-            "monthly_billing_annual_usd_eq": 1200,
             "billed_seats": 5,
-            "formula": "5 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 960,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1200,
+            "billed_monthly_usd": 1200
           },
           "10": {
             "plan": "Premium",
-            "annual_native": 1920,
-            "annual_usd_eq": 1920,
-            "monthly_billing_annual_native": 2400,
-            "monthly_billing_annual_usd_eq": 2400,
             "billed_seats": 10,
-            "formula": "10 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 1920,
+            "billed_yearly_usd": 1920,
+            "billed_monthly": 2400,
+            "billed_monthly_usd": 2400
           },
           "25": {
             "plan": "Premium",
-            "annual_native": 4800,
-            "annual_usd_eq": 4800,
-            "monthly_billing_annual_native": 6000,
-            "monthly_billing_annual_usd_eq": 6000,
             "billed_seats": 25,
-            "formula": "25 seats × $16/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 4800,
+            "billed_yearly_usd": 4800,
+            "billed_monthly": 6000,
+            "billed_monthly_usd": 6000
           }
         }
       }
@@ -1770,284 +1399,222 @@
       "name": "Kimai",
       "maker": "Kimai (Kevin Papst)",
       "is_own_product": false,
-      "best_for": "Cheapest paid cloud & MIT OSS",
       "currency": "EUR",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://www.kimai.org/pricing/",
-      "website_url": "https://www.kimai.org",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/kimai/",
-      "free_tier_available": false,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.kimai.org/en/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/kimai/",
+      "free_plan": false,
       "free_max_users": 0,
-      "free_limits": "Kimai Cloud has no free hosted tier, but the MIT open-source self-hosted version is €0 forever (bring your own server/VPS).",
-      "entry_paid_plan": "Cloud Standard",
-      "entry_annual_per_seat": 2.99,
-      "entry_monthly_per_seat": 3.99,
-      "min_paid_seats": 1,
+      "free_limits": "No free cloud plan (30-day trial). The open-source version is €0 if you run it on your own server.",
       "monitoring_level": "none",
-      "monitoring_note": "Pure time & billing ledger — zero screenshots, zero keystroke logging, full self-hosted data control.",
-      "offline_sync": false,
+      "monitoring_note": "A time and billing tool. No screenshots or activity tracking on its feature list.",
+      "offline": false,
       "eu_hosting": true,
       "open_source": true,
       "platforms": [
         "Web",
-        "Self-hosted (Docker / PHP)",
-        "Community iOS / Android apps"
+        "Self-hosted server"
       ],
-      "gotchas": [
-        "No free managed cloud tier — €0 applies strictly to self-hosting on your own PHP/MySQL or Docker server (adding ~€5–€10/mo VPS + admin upkeep).",
-        "No first-party offline desktop apps; daily tracking runs through the web interface and community-maintained mobile clients.",
-        "Several specialized plugins (advanced expenses, audit workflows) are paid add-ons on self-hosted installs, though bundled in Cloud Pro."
+      "limits": [
+        "There is no free cloud plan. The €0 price only applies if you run your own server and look after it.",
+        "It runs in the browser. We found no first-party desktop app or offline mode.",
+        "Prices exclude VAT. BaseHour (our product) includes it, so the two euro prices are not directly comparable."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Cloud Standard",
-          "annual_per_seat": 2.99,
-          "monthly_per_seat": 3.99,
+          "per_seat_month_billed_yearly": 2.99,
+          "per_seat_month_billed_monthly": 3.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing"
-          ],
-          "limits": [
-            "Expenses, budgets, leave tracking, and SSO require Professional (€3.99/seat)",
-            "Prepaid license model — billed in EUR with no free managed cloud tier"
-          ],
-          "highlights": [
-            "Lowest managed cloud rate for billable hours + PDF/DOCX/XLSX invoicing",
-            "Unlimited projects, customers, tags, and full REST API included"
           ]
         },
         {
           "name": "Cloud Professional",
-          "annual_per_seat": 3.99,
-          "monthly_per_seat": 4.99,
+          "per_seat_month_billed_yearly": 3.99,
+          "per_seat_month_billed_monthly": 4.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "No first-party offline desktop apps (web UI + community mobile apps)",
-            "Monthly billing adds 25% (€4.99 vs €3.99 annual)"
-          ],
-          "highlights": [
-            "Project budgets, expenses, leave/vacation tracking, and working-hour accounts",
-            "SSO and advanced audit/export plugins bundled (extra on self-hosted)"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Cloud Standard",
-            "annual_native": 36,
-            "annual_usd_eq": 39,
-            "monthly_billing_annual_native": 48,
-            "monthly_billing_annual_usd_eq": 52,
             "billed_seats": 1,
-            "formula": "1 seat × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $39/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 36,
+            "billed_yearly_usd": 38,
+            "billed_monthly": 48,
+            "billed_monthly_usd": 51
           },
           "3": {
             "plan": "Cloud Standard",
-            "annual_native": 108,
-            "annual_usd_eq": 116,
-            "monthly_billing_annual_native": 144,
-            "monthly_billing_annual_usd_eq": 155,
             "billed_seats": 3,
-            "formula": "3 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $116/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 108,
+            "billed_yearly_usd": 115,
+            "billed_monthly": 144,
+            "billed_monthly_usd": 154
           },
           "5": {
             "plan": "Cloud Standard",
-            "annual_native": 179,
-            "annual_usd_eq": 194,
-            "monthly_billing_annual_native": 239,
-            "monthly_billing_annual_usd_eq": 259,
             "billed_seats": 5,
-            "formula": "5 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $194/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 179,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 239,
+            "billed_monthly_usd": 256
           },
           "10": {
             "plan": "Cloud Standard",
-            "annual_native": 359,
-            "annual_usd_eq": 388,
-            "monthly_billing_annual_native": 479,
-            "monthly_billing_annual_usd_eq": 517,
             "billed_seats": 10,
-            "formula": "10 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $388/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 359,
+            "billed_yearly_usd": 384,
+            "billed_monthly": 479,
+            "billed_monthly_usd": 513
           },
           "25": {
             "plan": "Cloud Standard",
-            "annual_native": 897,
-            "annual_usd_eq": 969,
-            "monthly_billing_annual_native": 1197,
-            "monthly_billing_annual_usd_eq": 1293,
             "billed_seats": 25,
-            "formula": "25 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $969/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 897,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1197,
+            "billed_monthly_usd": 1282
           }
         },
         "billable": {
           "1": {
             "plan": "Cloud Standard",
-            "annual_native": 36,
-            "annual_usd_eq": 39,
-            "monthly_billing_annual_native": 48,
-            "monthly_billing_annual_usd_eq": 52,
             "billed_seats": 1,
-            "formula": "1 seat × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $39/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 36,
+            "billed_yearly_usd": 38,
+            "billed_monthly": 48,
+            "billed_monthly_usd": 51
           },
           "3": {
             "plan": "Cloud Standard",
-            "annual_native": 108,
-            "annual_usd_eq": 116,
-            "monthly_billing_annual_native": 144,
-            "monthly_billing_annual_usd_eq": 155,
             "billed_seats": 3,
-            "formula": "3 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $116/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 108,
+            "billed_yearly_usd": 115,
+            "billed_monthly": 144,
+            "billed_monthly_usd": 154
           },
           "5": {
             "plan": "Cloud Standard",
-            "annual_native": 179,
-            "annual_usd_eq": 194,
-            "monthly_billing_annual_native": 239,
-            "monthly_billing_annual_usd_eq": 259,
             "billed_seats": 5,
-            "formula": "5 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $194/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 179,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 239,
+            "billed_monthly_usd": 256
           },
           "10": {
             "plan": "Cloud Standard",
-            "annual_native": 359,
-            "annual_usd_eq": 388,
-            "monthly_billing_annual_native": 479,
-            "monthly_billing_annual_usd_eq": 517,
             "billed_seats": 10,
-            "formula": "10 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $388/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 359,
+            "billed_yearly_usd": 384,
+            "billed_monthly": 479,
+            "billed_monthly_usd": 513
           },
           "25": {
             "plan": "Cloud Standard",
-            "annual_native": 897,
-            "annual_usd_eq": 969,
-            "monthly_billing_annual_native": 1197,
-            "monthly_billing_annual_usd_eq": 1293,
             "billed_seats": 25,
-            "formula": "25 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $969/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 897,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1197,
+            "billed_monthly_usd": 1282
           }
         },
         "invoicing": {
           "1": {
             "plan": "Cloud Standard",
-            "annual_native": 36,
-            "annual_usd_eq": 39,
-            "monthly_billing_annual_native": 48,
-            "monthly_billing_annual_usd_eq": 52,
             "billed_seats": 1,
-            "formula": "1 seat × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $39/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 36,
+            "billed_yearly_usd": 38,
+            "billed_monthly": 48,
+            "billed_monthly_usd": 51
           },
           "3": {
             "plan": "Cloud Standard",
-            "annual_native": 108,
-            "annual_usd_eq": 116,
-            "monthly_billing_annual_native": 144,
-            "monthly_billing_annual_usd_eq": 155,
             "billed_seats": 3,
-            "formula": "3 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $116/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 108,
+            "billed_yearly_usd": 115,
+            "billed_monthly": 144,
+            "billed_monthly_usd": 154
           },
           "5": {
             "plan": "Cloud Standard",
-            "annual_native": 179,
-            "annual_usd_eq": 194,
-            "monthly_billing_annual_native": 239,
-            "monthly_billing_annual_usd_eq": 259,
             "billed_seats": 5,
-            "formula": "5 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $194/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 179,
+            "billed_yearly_usd": 192,
+            "billed_monthly": 239,
+            "billed_monthly_usd": 256
           },
           "10": {
             "plan": "Cloud Standard",
-            "annual_native": 359,
-            "annual_usd_eq": 388,
-            "monthly_billing_annual_native": 479,
-            "monthly_billing_annual_usd_eq": 517,
             "billed_seats": 10,
-            "formula": "10 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $388/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 359,
+            "billed_yearly_usd": 384,
+            "billed_monthly": 479,
+            "billed_monthly_usd": 513
           },
           "25": {
             "plan": "Cloud Standard",
-            "annual_native": 897,
-            "annual_usd_eq": 969,
-            "monthly_billing_annual_native": 1197,
-            "monthly_billing_annual_usd_eq": 1293,
             "billed_seats": 25,
-            "formula": "25 seats × €2.99/mo × 12 (Cloud Standard, annual billing)",
-            "note": "≈ $969/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 897,
+            "billed_yearly_usd": 960,
+            "billed_monthly": 1197,
+            "billed_monthly_usd": 1282
           }
         },
         "budgets": {
           "1": {
             "plan": "Cloud Professional",
-            "annual_native": 48,
-            "annual_usd_eq": 52,
-            "monthly_billing_annual_native": 60,
-            "monthly_billing_annual_usd_eq": 65,
             "billed_seats": 1,
-            "formula": "1 seat × €3.99/mo × 12 (Cloud Professional, annual billing)",
-            "note": "≈ $52/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 48,
+            "billed_yearly_usd": 51,
+            "billed_monthly": 60,
+            "billed_monthly_usd": 64
           },
           "3": {
             "plan": "Cloud Professional",
-            "annual_native": 144,
-            "annual_usd_eq": 155,
-            "monthly_billing_annual_native": 180,
-            "monthly_billing_annual_usd_eq": 194,
             "billed_seats": 3,
-            "formula": "3 seats × €3.99/mo × 12 (Cloud Professional, annual billing)",
-            "note": "≈ $155/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 144,
+            "billed_yearly_usd": 154,
+            "billed_monthly": 180,
+            "billed_monthly_usd": 192
           },
           "5": {
             "plan": "Cloud Professional",
-            "annual_native": 239,
-            "annual_usd_eq": 259,
-            "monthly_billing_annual_native": 299,
-            "monthly_billing_annual_usd_eq": 323,
             "billed_seats": 5,
-            "formula": "5 seats × €3.99/mo × 12 (Cloud Professional, annual billing)",
-            "note": "≈ $259/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 239,
+            "billed_yearly_usd": 256,
+            "billed_monthly": 299,
+            "billed_monthly_usd": 321
           },
           "10": {
             "plan": "Cloud Professional",
-            "annual_native": 479,
-            "annual_usd_eq": 517,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 647,
             "billed_seats": 10,
-            "formula": "10 seats × €3.99/mo × 12 (Cloud Professional, annual billing)",
-            "note": "≈ $517/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 479,
+            "billed_yearly_usd": 513,
+            "billed_monthly": 599,
+            "billed_monthly_usd": 641
           },
           "25": {
             "plan": "Cloud Professional",
-            "annual_native": 1197,
-            "annual_usd_eq": 1293,
-            "monthly_billing_annual_native": 1497,
-            "monthly_billing_annual_usd_eq": 1617,
             "billed_seats": 25,
-            "formula": "25 seats × €3.99/mo × 12 (Cloud Professional, annual billing)",
-            "note": "≈ $1,293/yr USD at 1 EUR = $1.08"
+            "billed_yearly": 1197,
+            "billed_yearly_usd": 1282,
+            "billed_monthly": 1497,
+            "billed_monthly_usd": 1603
           }
         }
       }
@@ -2057,22 +1624,17 @@
       "name": "Hubstaff",
       "maker": "Netsoft Holdings",
       "is_own_product": false,
-      "best_for": "Best GPS geofencing & payroll",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://hubstaff.com/pricing",
-      "website_url": "https://hubstaff.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/hubstaff/",
-      "free_tier_available": false,
-      "free_max_users": 0,
-      "free_limits": "No free team plan (14-day free trial only; 2-seat paid minimum on Starter, Grow, and Team).",
-      "entry_paid_plan": "Starter",
-      "entry_annual_per_seat": 4.99,
-      "entry_monthly_per_seat": 7,
-      "min_paid_seats": 2,
+      "checked_at": "2026-12-21",
+      "price_source": "https://hubstaff.com/hubstaff-pricing-guide",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/hubstaff/",
+      "free_plan": true,
+      "free_max_users": 1,
+      "free_limits": "1 seat (the owner only). Time tracking, timesheets, activity levels, 100 screenshots a month, and invoices for up to 3 clients.",
       "monitoring_level": "core",
-      "monitoring_note": "Activity percentages (keyboard/mouse), randomized screenshots, app/URL tracking, and GPS are core features.",
-      "offline_sync": true,
+      "monitoring_note": "Activity levels (keyboard and mouse), screenshots and app tracking are core features. GPS is a paid add-on.",
+      "offline": true,
       "eu_hosting": false,
       "open_source": false,
       "platforms": [
@@ -2084,280 +1646,217 @@
         "Android",
         "Chrome extension"
       ],
-      "gotchas": [
-        "2-seat paid minimum across Starter, Grow, and Team — a solo user always pays for 2 seats ($120–$240/yr annual) and there is no free team plan.",
-        "Grow ($7.50/seat = $900/yr for 10 seats) restricts you to just 1 integration and omits automated payroll and scheduling until Team ($10/seat = $1,200/yr).",
-        "Core activity percentages (keyboard/mouse) and periodic screenshots routinely trigger friction on salaried engineering or creative teams."
+      "limits": [
+        "GPS is not included. The Locations add-on costs $3.33 a seat a month and is only sold with Team, so 10 seats with GPS cost $1,600 a year.",
+        "Paid plans have a 2-seat minimum according to third-party sources. We did not find it on Hubstaff’s own pages.",
+        "Starter allows 5 clients and no integrations, and Grow allows one integration."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Starter",
-          "annual_per_seat": 4.99,
-          "monthly_per_seat": 7,
+          "per_seat_month_billed_yearly": 4.99,
+          "per_seat_month_billed_monthly": 7,
           "min_seats": 2,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
-            "billable"
-          ],
-          "limits": [
-            "Strict 2-seat minimum ($120/yr annual floor even for 1 user)",
-            "Capped at 5 clients; no project budgets, expenses, or payroll automation"
-          ],
-          "highlights": [
-            "Time tracking, automated timesheets, activity levels, and basic invoicing",
-            "Desktop (Win/Mac/Linux) and mobile apps with offline queueing"
+            "billable",
+            "invoicing"
           ]
         },
         {
           "name": "Grow",
-          "annual_per_seat": 7.5,
-          "monthly_per_seat": 9,
+          "per_seat_month_billed_yearly": 7.5,
+          "per_seat_month_billed_monthly": 9,
           "min_seats": 2,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing"
-          ],
-          "limits": [
-            "2-seat minimum ($180/yr annual floor) and capped at just 1 integration",
-            "Automated payroll, shift scheduling, and approvals wait for Team ($10/seat)"
-          ],
-          "highlights": [
-            "Unlimited clients & invoicing, project budgets, expenses, and idle timeout",
-            "Expanded screenshot capture plus app and URL activity tracking"
           ]
         },
         {
           "name": "Team",
-          "annual_per_seat": 10,
-          "monthly_per_seat": 12,
+          "per_seat_month_billed_yearly": 10,
+          "per_seat_month_billed_monthly": 12,
           "min_seats": 2,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "2-seat minimum ($240/yr floor); HIPAA/SOC-2 enterprise starts at $25/seat",
-            "Surveillance-first defaults require clear staff disclosure before rollout"
-          ],
-          "highlights": [
-            "Automated contractor payroll payouts, shift scheduling, and approvals",
-            "Unlimited integrations, unlimited job sites, and GPS geofencing"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
-            "plan": "Starter",
-            "annual_native": 120,
-            "annual_usd_eq": 120,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
-            "billed_seats": 2,
-            "formula": "2 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": "2-seat paid minimum (you pay for 2 seats)"
+            "plan": "Free",
+            "billed_seats": 1,
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Starter",
-            "annual_native": 180,
-            "annual_usd_eq": 180,
-            "monthly_billing_annual_native": 252,
-            "monthly_billing_annual_usd_eq": 252,
             "billed_seats": 3,
-            "formula": "3 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 180,
+            "billed_yearly_usd": 180,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 252
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 299,
-            "annual_usd_eq": 299,
-            "monthly_billing_annual_native": 420,
-            "monthly_billing_annual_usd_eq": 420,
             "billed_seats": 5,
-            "formula": "5 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 299,
+            "billed_yearly_usd": 299,
+            "billed_monthly": 420,
+            "billed_monthly_usd": 420
           },
           "10": {
             "plan": "Starter",
-            "annual_native": 599,
-            "annual_usd_eq": 599,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
             "billed_seats": 10,
-            "formula": "10 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 840,
+            "billed_monthly_usd": 840
           },
           "25": {
             "plan": "Starter",
-            "annual_native": 1497,
-            "annual_usd_eq": 1497,
-            "monthly_billing_annual_native": 2100,
-            "monthly_billing_annual_usd_eq": 2100,
             "billed_seats": 25,
-            "formula": "25 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 1497,
+            "billed_yearly_usd": 1497,
+            "billed_monthly": 2100,
+            "billed_monthly_usd": 2100
           }
         },
         "billable": {
           "1": {
-            "plan": "Starter",
-            "annual_native": 120,
-            "annual_usd_eq": 120,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
-            "billed_seats": 2,
-            "formula": "2 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": "2-seat paid minimum (you pay for 2 seats)"
+            "plan": "Free",
+            "billed_seats": 1,
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Starter",
-            "annual_native": 180,
-            "annual_usd_eq": 180,
-            "monthly_billing_annual_native": 252,
-            "monthly_billing_annual_usd_eq": 252,
             "billed_seats": 3,
-            "formula": "3 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 180,
+            "billed_yearly_usd": 180,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 252
           },
           "5": {
             "plan": "Starter",
-            "annual_native": 299,
-            "annual_usd_eq": 299,
-            "monthly_billing_annual_native": 420,
-            "monthly_billing_annual_usd_eq": 420,
             "billed_seats": 5,
-            "formula": "5 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 299,
+            "billed_yearly_usd": 299,
+            "billed_monthly": 420,
+            "billed_monthly_usd": 420
           },
           "10": {
             "plan": "Starter",
-            "annual_native": 599,
-            "annual_usd_eq": 599,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
             "billed_seats": 10,
-            "formula": "10 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 840,
+            "billed_monthly_usd": 840
           },
           "25": {
             "plan": "Starter",
-            "annual_native": 1497,
-            "annual_usd_eq": 1497,
-            "monthly_billing_annual_native": 2100,
-            "monthly_billing_annual_usd_eq": 2100,
             "billed_seats": 25,
-            "formula": "25 seats × $4.99/mo × 12 (Starter, annual billing)",
-            "note": ""
+            "billed_yearly": 1497,
+            "billed_yearly_usd": 1497,
+            "billed_monthly": 2100,
+            "billed_monthly_usd": 2100
           }
         },
         "invoicing": {
           "1": {
-            "plan": "Grow",
-            "annual_native": 180,
-            "annual_usd_eq": 180,
-            "monthly_billing_annual_native": 216,
-            "monthly_billing_annual_usd_eq": 216,
-            "billed_seats": 2,
-            "formula": "2 seats × $7.50/mo × 12 (Grow, annual billing)",
-            "note": "2-seat paid minimum (you pay for 2 seats)"
+            "plan": "Free",
+            "billed_seats": 1,
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
-            "plan": "Grow",
-            "annual_native": 270,
-            "annual_usd_eq": 270,
-            "monthly_billing_annual_native": 324,
-            "monthly_billing_annual_usd_eq": 324,
+            "plan": "Starter",
             "billed_seats": 3,
-            "formula": "3 seats × $7.50/mo × 12 (Grow, annual billing)",
-            "note": ""
+            "billed_yearly": 180,
+            "billed_yearly_usd": 180,
+            "billed_monthly": 252,
+            "billed_monthly_usd": 252
           },
           "5": {
-            "plan": "Grow",
-            "annual_native": 450,
-            "annual_usd_eq": 450,
-            "monthly_billing_annual_native": 540,
-            "monthly_billing_annual_usd_eq": 540,
+            "plan": "Starter",
             "billed_seats": 5,
-            "formula": "5 seats × $7.50/mo × 12 (Grow, annual billing)",
-            "note": ""
+            "billed_yearly": 299,
+            "billed_yearly_usd": 299,
+            "billed_monthly": 420,
+            "billed_monthly_usd": 420
           },
           "10": {
-            "plan": "Grow",
-            "annual_native": 900,
-            "annual_usd_eq": 900,
-            "monthly_billing_annual_native": 1080,
-            "monthly_billing_annual_usd_eq": 1080,
+            "plan": "Starter",
             "billed_seats": 10,
-            "formula": "10 seats × $7.50/mo × 12 (Grow, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 840,
+            "billed_monthly_usd": 840
           },
           "25": {
-            "plan": "Grow",
-            "annual_native": 2250,
-            "annual_usd_eq": 2250,
-            "monthly_billing_annual_native": 2700,
-            "monthly_billing_annual_usd_eq": 2700,
+            "plan": "Starter",
             "billed_seats": 25,
-            "formula": "25 seats × $7.50/mo × 12 (Grow, annual billing)",
-            "note": ""
+            "billed_yearly": 1497,
+            "billed_yearly_usd": 1497,
+            "billed_monthly": 2100,
+            "billed_monthly_usd": 2100
           }
         },
         "budgets": {
           "1": {
             "plan": "Team",
-            "annual_native": 240,
-            "annual_usd_eq": 240,
-            "monthly_billing_annual_native": 288,
-            "monthly_billing_annual_usd_eq": 288,
             "billed_seats": 2,
-            "formula": "2 seats × $10/mo × 12 (Team, annual billing)",
-            "note": "2-seat paid minimum (you pay for 2 seats)"
+            "billed_yearly": 240,
+            "billed_yearly_usd": 240,
+            "billed_monthly": 288,
+            "billed_monthly_usd": 288
           },
           "3": {
             "plan": "Team",
-            "annual_native": 360,
-            "annual_usd_eq": 360,
-            "monthly_billing_annual_native": 432,
-            "monthly_billing_annual_usd_eq": 432,
             "billed_seats": 3,
-            "formula": "3 seats × $10/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 360,
+            "billed_yearly_usd": 360,
+            "billed_monthly": 432,
+            "billed_monthly_usd": 432
           },
           "5": {
             "plan": "Team",
-            "annual_native": 600,
-            "annual_usd_eq": 600,
-            "monthly_billing_annual_native": 720,
-            "monthly_billing_annual_usd_eq": 720,
             "billed_seats": 5,
-            "formula": "5 seats × $10/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 600,
+            "billed_yearly_usd": 600,
+            "billed_monthly": 720,
+            "billed_monthly_usd": 720
           },
           "10": {
             "plan": "Team",
-            "annual_native": 1200,
-            "annual_usd_eq": 1200,
-            "monthly_billing_annual_native": 1440,
-            "monthly_billing_annual_usd_eq": 1440,
             "billed_seats": 10,
-            "formula": "10 seats × $10/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 1200,
+            "billed_yearly_usd": 1200,
+            "billed_monthly": 1440,
+            "billed_monthly_usd": 1440
           },
           "25": {
             "plan": "Team",
-            "annual_native": 3000,
-            "annual_usd_eq": 3000,
-            "monthly_billing_annual_native": 3600,
-            "monthly_billing_annual_usd_eq": 3600,
             "billed_seats": 25,
-            "formula": "25 seats × $10/mo × 12 (Team, annual billing)",
-            "note": ""
+            "billed_yearly": 3000,
+            "billed_yearly_usd": 3000,
+            "billed_monthly": 3600,
+            "billed_monthly_usd": 3600
           }
         }
       }
@@ -2367,22 +1866,17 @@
       "name": "Time Doctor",
       "maker": "Time Doctor",
       "is_own_product": false,
-      "best_for": "Best BPO video & activity suite",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://www.timedoctor.com/pricing/",
-      "website_url": "https://www.timedoctor.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/time-doctor/",
-      "free_tier_available": false,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.timedoctor.com/pricing",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/time-doctor/",
+      "free_plan": false,
       "free_max_users": 0,
-      "free_limits": "No permanent free plan. 14-day full-feature trial (no credit card required).",
-      "entry_paid_plan": "Standard (Unified Plan)",
-      "entry_annual_per_seat": 12,
-      "entry_monthly_per_seat": 14,
-      "min_paid_seats": 1,
+      "free_limits": "No free plan. 14-day trial of the full product without a credit card.",
       "monitoring_level": "core",
-      "monitoring_note": "Heavy monitoring: periodic screenshots, optional video screen recording, app/URL ratings, and idle alerts.",
-      "offline_sync": true,
+      "monitoring_note": "Monitoring is the main purpose: screenshots, video screen recording, app and website ratings, and inactivity alerts.",
+      "offline": true,
       "eu_hosting": false,
       "open_source": false,
       "platforms": [
@@ -2394,242 +1888,86 @@
         "Android",
         "Chrome extension"
       ],
-      "gotchas": [
-        "Retired lower Basic/Standard tiers into one $12/seat annual ($14 monthly) plan — costing $1,440/yr for 10 seats with no free plan.",
-        "SSO, audit logs, and advanced IT controls require a +$3/user/mo Data & Security add-on with a 15-user minimum (+$540/yr floor = $2,700/yr at 15 seats).",
-        "Periodic screenshots, distraction pop-ups, and optional video recording are overly invasive for high-trust software or creative teams."
+      "limits": [
+        "There is one plan at $12 a seat ($14 on monthly billing) and no free version: $1,440 a year for 10 seats.",
+        "The plan keeps 6 months of data. Two years of history needs the add-on.",
+        "Single sign-on, audit logs and the API cost $3 more per user with a 15-user minimum: $2,700 a year in total for 15 seats."
       ],
-      "tiers": [
+      "plans": [
         {
-          "name": "Standard (Unified Plan)",
-          "annual_per_seat": 12,
-          "monthly_per_seat": 14,
+          "name": "Time Doctor plan",
+          "per_seat_month_billed_yearly": 12,
+          "per_seat_month_billed_monthly": 14,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
-            "basic",
-            "billable",
-            "invoicing",
-            "budgets"
-          ],
-          "limits": [
-            "No budget entry tier — every seat starts at $12/mo annual ($14 monthly)",
-            "SSO and audit logs add +$3/user/mo with a 15-user minimum (+$540/yr floor)"
-          ],
-          "highlights": [
-            "Screenshots, optional video screen capture, and app/URL productivity ratings",
-            "Time Doctor AI insights, attendance, break tracking, approvals & payroll reports"
+          "covers": [
+            "basic"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 144,
-            "annual_usd_eq": 144,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
+            "plan": "Time Doctor plan",
             "billed_seats": 1,
-            "formula": "1 seat × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
+            "billed_yearly": 144,
+            "billed_yearly_usd": 144,
+            "billed_monthly": 168,
+            "billed_monthly_usd": 168
           },
           "3": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 432,
-            "annual_usd_eq": 432,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
+            "plan": "Time Doctor plan",
             "billed_seats": 3,
-            "formula": "3 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
+            "billed_yearly": 432,
+            "billed_yearly_usd": 432,
+            "billed_monthly": 504,
+            "billed_monthly_usd": 504
           },
           "5": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 720,
-            "annual_usd_eq": 720,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
+            "plan": "Time Doctor plan",
             "billed_seats": 5,
-            "formula": "5 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
+            "billed_yearly": 720,
+            "billed_yearly_usd": 720,
+            "billed_monthly": 840,
+            "billed_monthly_usd": 840
           },
           "10": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 1440,
-            "annual_usd_eq": 1440,
-            "monthly_billing_annual_native": 1680,
-            "monthly_billing_annual_usd_eq": 1680,
+            "plan": "Time Doctor plan",
             "billed_seats": 10,
-            "formula": "10 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
+            "billed_yearly": 1440,
+            "billed_yearly_usd": 1440,
+            "billed_monthly": 1680,
+            "billed_monthly_usd": 1680
           },
           "25": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 3600,
-            "annual_usd_eq": 3600,
-            "monthly_billing_annual_native": 4200,
-            "monthly_billing_annual_usd_eq": 4200,
+            "plan": "Time Doctor plan",
             "billed_seats": 25,
-            "formula": "25 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
+            "billed_yearly": 3600,
+            "billed_yearly_usd": 3600,
+            "billed_monthly": 4200,
+            "billed_monthly_usd": 4200
           }
         },
         "billable": {
-          "1": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 144,
-            "annual_usd_eq": 144,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
-            "billed_seats": 1,
-            "formula": "1 seat × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 432,
-            "annual_usd_eq": 432,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
-            "billed_seats": 3,
-            "formula": "3 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 720,
-            "annual_usd_eq": 720,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
-            "billed_seats": 5,
-            "formula": "5 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 1440,
-            "annual_usd_eq": 1440,
-            "monthly_billing_annual_native": 1680,
-            "monthly_billing_annual_usd_eq": 1680,
-            "billed_seats": 10,
-            "formula": "10 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 3600,
-            "annual_usd_eq": 3600,
-            "monthly_billing_annual_native": 4200,
-            "monthly_billing_annual_usd_eq": 4200,
-            "billed_seats": 25,
-            "formula": "25 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         },
         "invoicing": {
-          "1": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 144,
-            "annual_usd_eq": 144,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
-            "billed_seats": 1,
-            "formula": "1 seat × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 432,
-            "annual_usd_eq": 432,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
-            "billed_seats": 3,
-            "formula": "3 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 720,
-            "annual_usd_eq": 720,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
-            "billed_seats": 5,
-            "formula": "5 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 1440,
-            "annual_usd_eq": 1440,
-            "monthly_billing_annual_native": 1680,
-            "monthly_billing_annual_usd_eq": 1680,
-            "billed_seats": 10,
-            "formula": "10 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 3600,
-            "annual_usd_eq": 3600,
-            "monthly_billing_annual_native": 4200,
-            "monthly_billing_annual_usd_eq": 4200,
-            "billed_seats": 25,
-            "formula": "25 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         },
         "budgets": {
-          "1": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 144,
-            "annual_usd_eq": 144,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
-            "billed_seats": 1,
-            "formula": "1 seat × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 432,
-            "annual_usd_eq": 432,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
-            "billed_seats": 3,
-            "formula": "3 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 720,
-            "annual_usd_eq": 720,
-            "monthly_billing_annual_native": 840,
-            "monthly_billing_annual_usd_eq": 840,
-            "billed_seats": 5,
-            "formula": "5 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 1440,
-            "annual_usd_eq": 1440,
-            "monthly_billing_annual_native": 1680,
-            "monthly_billing_annual_usd_eq": 1680,
-            "billed_seats": 10,
-            "formula": "10 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Standard (Unified Plan)",
-            "annual_native": 3600,
-            "annual_usd_eq": 3600,
-            "monthly_billing_annual_native": 4200,
-            "monthly_billing_annual_usd_eq": 4200,
-            "billed_seats": 25,
-            "formula": "25 seats × $12/mo × 12 (Standard (Unified Plan), annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         }
       }
     },
@@ -2638,23 +1976,18 @@
       "name": "TimeCamp",
       "maker": "TimeCamp S.A.",
       "is_own_product": false,
-      "best_for": "Best $0 unlimited auto-tracker",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://www.timecamp.com/pricing/",
-      "website_url": "https://www.timecamp.com",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/timecamp/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.timecamp.com/pricing/",
+      "price_note": null,
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/timecamp/",
+      "free_plan": true,
       "free_max_users": null,
-      "free_limits": "Unlimited users forever. Manual + automatic keyword time tracking, desktop/mobile apps, basic reports. No billable rates, invoicing, or budgets.",
-      "entry_paid_plan": "Starter",
-      "entry_annual_per_seat": 3.99,
-      "entry_monthly_per_seat": 5.49,
-      "min_paid_seats": 1,
+      "free_limits": "Unlimited users and projects. Timer, automatic keyword tracking, GPS, PDF reports and the API. No billable time, invoices or budgets.",
       "monitoring_level": "opt-in",
-      "monitoring_note": "Automatic keyword tracking on all tiers; optional screenshots unlocked on Ultimate ($9.99/seat annual).",
-      "offline_sync": true,
-      "eu_hosting": true,
+      "monitoring_note": "Keyword tracking and GPS are on every plan, app and website tracking starts on Premium, and optional screenshots on Ultimate.",
+      "offline": true,
+      "eu_hosting": false,
       "open_source": false,
       "platforms": [
         "Web",
@@ -2665,278 +1998,213 @@
         "Android",
         "Browser extensions"
       ],
-      "gotchas": [
-        "Starter ($3.99/seat annual) omits billable rates and approvals — client-billing teams jump to $6.99 Premium ($839/yr for 10) or $9.99 Ultimate ($1,199/yr).",
-        "Premium ($6.99/seat) caps workspaces at just 1 PM integration; connecting two tools forces $9.99/seat Ultimate.",
-        "Steep monthly billing penalties across every tier (+38% Starter, +43% Premium, +40% Ultimate)."
+      "limits": [
+        "TimeCamp’s comparison table lists billable rates only on Ultimate ($1,199 a year for 10 seats), although Premium includes \"billable time\".",
+        "Premium ($6.99 a seat) syncs projects with one other tool. A second one needs Ultimate.",
+        "Paying monthly costs 38% to 43% more, depending on the plan. The AI tracker is billed by use on top."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Starter",
-          "annual_per_seat": 3.99,
-          "monthly_per_seat": 5.49,
+          "per_seat_month_billed_yearly": 3.99,
+          "per_seat_month_billed_monthly": 5.49,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic"
-          ],
-          "limits": [
-            "Excludes billable rates, project budgets, and timesheet approvals",
-            "Monthly billing jumps +38% ($5.49/mo vs $3.99 annual)"
-          ],
-          "highlights": [
-            "Attendance, time-off, overtime tracking, and simple invoicing",
-            "Unlimited projects, tasks, and automatic desktop keyword tracking"
           ]
         },
         {
           "name": "Premium",
-          "annual_per_seat": 6.99,
-          "monthly_per_seat": 9.99,
+          "per_seat_month_billed_yearly": 6.99,
+          "per_seat_month_billed_monthly": 9.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
-            "basic",
-            "billable"
-          ],
-          "limits": [
-            "Capped at 1 PM integration; approvals, labor costs & expenses require Ultimate",
-            "Monthly billing jumps +43% ($9.99/mo vs $6.99 annual)"
-          ],
-          "highlights": [
-            "Billable hours & rates, project budgets, and productivity tracking",
-            "1 third-party PM integration and custom report exports"
+          "covers": [
+            "basic"
           ]
         },
         {
           "name": "Ultimate",
-          "annual_per_seat": 9.99,
-          "monthly_per_seat": 13.99,
+          "per_seat_month_billed_yearly": 9.99,
+          "per_seat_month_billed_monthly": 13.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
+          "covers": [
             "basic",
             "billable",
             "invoicing",
             "budgets"
-          ],
-          "limits": [
-            "Monthly billing adds +40% ($13.99/mo vs $9.99 annual = $1,679/yr for 10 seats)",
-            "Optional screenshots sit on Ultimate and should be explicitly configured"
-          ],
-          "highlights": [
-            "Timesheet approvals, custom billing rates, labor costs, and expenses",
-            "Unlimited PM/accounting integrations and optional screenshots"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 5,
-            "formula": "Free plan covers 5 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "10": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 10,
-            "formula": "Free plan covers 10 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "25": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 25,
-            "formula": "Free plan covers 25 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           }
         },
         "billable": {
           "1": {
-            "plan": "Premium",
-            "annual_native": 84,
-            "annual_usd_eq": 84,
-            "monthly_billing_annual_native": 120,
-            "monthly_billing_annual_usd_eq": 120,
+            "plan": "Ultimate",
             "billed_seats": 1,
-            "formula": "1 seat × $6.99/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 120,
+            "billed_yearly_usd": 120,
+            "billed_monthly": 168,
+            "billed_monthly_usd": 168
           },
           "3": {
-            "plan": "Premium",
-            "annual_native": 252,
-            "annual_usd_eq": 252,
-            "monthly_billing_annual_native": 360,
-            "monthly_billing_annual_usd_eq": 360,
+            "plan": "Ultimate",
             "billed_seats": 3,
-            "formula": "3 seats × $6.99/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 360,
+            "billed_yearly_usd": 360,
+            "billed_monthly": 504,
+            "billed_monthly_usd": 504
           },
           "5": {
-            "plan": "Premium",
-            "annual_native": 419,
-            "annual_usd_eq": 419,
-            "monthly_billing_annual_native": 599,
-            "monthly_billing_annual_usd_eq": 599,
+            "plan": "Ultimate",
             "billed_seats": 5,
-            "formula": "5 seats × $6.99/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 839
           },
           "10": {
-            "plan": "Premium",
-            "annual_native": 839,
-            "annual_usd_eq": 839,
-            "monthly_billing_annual_native": 1199,
-            "monthly_billing_annual_usd_eq": 1199,
+            "plan": "Ultimate",
             "billed_seats": 10,
-            "formula": "10 seats × $6.99/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 1199,
+            "billed_yearly_usd": 1199,
+            "billed_monthly": 1679,
+            "billed_monthly_usd": 1679
           },
           "25": {
-            "plan": "Premium",
-            "annual_native": 2097,
-            "annual_usd_eq": 2097,
-            "monthly_billing_annual_native": 2997,
-            "monthly_billing_annual_usd_eq": 2997,
+            "plan": "Ultimate",
             "billed_seats": 25,
-            "formula": "25 seats × $6.99/mo × 12 (Premium, annual billing)",
-            "note": ""
+            "billed_yearly": 2997,
+            "billed_yearly_usd": 2997,
+            "billed_monthly": 4197,
+            "billed_monthly_usd": 4197
           }
         },
         "invoicing": {
           "1": {
             "plan": "Ultimate",
-            "annual_native": 120,
-            "annual_usd_eq": 120,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
             "billed_seats": 1,
-            "formula": "1 seat × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 120,
+            "billed_yearly_usd": 120,
+            "billed_monthly": 168,
+            "billed_monthly_usd": 168
           },
           "3": {
             "plan": "Ultimate",
-            "annual_native": 360,
-            "annual_usd_eq": 360,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
             "billed_seats": 3,
-            "formula": "3 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 360,
+            "billed_yearly_usd": 360,
+            "billed_monthly": 504,
+            "billed_monthly_usd": 504
           },
           "5": {
             "plan": "Ultimate",
-            "annual_native": 599,
-            "annual_usd_eq": 599,
-            "monthly_billing_annual_native": 839,
-            "monthly_billing_annual_usd_eq": 839,
             "billed_seats": 5,
-            "formula": "5 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 839
           },
           "10": {
             "plan": "Ultimate",
-            "annual_native": 1199,
-            "annual_usd_eq": 1199,
-            "monthly_billing_annual_native": 1679,
-            "monthly_billing_annual_usd_eq": 1679,
             "billed_seats": 10,
-            "formula": "10 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 1199,
+            "billed_yearly_usd": 1199,
+            "billed_monthly": 1679,
+            "billed_monthly_usd": 1679
           },
           "25": {
             "plan": "Ultimate",
-            "annual_native": 2997,
-            "annual_usd_eq": 2997,
-            "monthly_billing_annual_native": 4197,
-            "monthly_billing_annual_usd_eq": 4197,
             "billed_seats": 25,
-            "formula": "25 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 2997,
+            "billed_yearly_usd": 2997,
+            "billed_monthly": 4197,
+            "billed_monthly_usd": 4197
           }
         },
         "budgets": {
           "1": {
             "plan": "Ultimate",
-            "annual_native": 120,
-            "annual_usd_eq": 120,
-            "monthly_billing_annual_native": 168,
-            "monthly_billing_annual_usd_eq": 168,
             "billed_seats": 1,
-            "formula": "1 seat × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 120,
+            "billed_yearly_usd": 120,
+            "billed_monthly": 168,
+            "billed_monthly_usd": 168
           },
           "3": {
             "plan": "Ultimate",
-            "annual_native": 360,
-            "annual_usd_eq": 360,
-            "monthly_billing_annual_native": 504,
-            "monthly_billing_annual_usd_eq": 504,
             "billed_seats": 3,
-            "formula": "3 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 360,
+            "billed_yearly_usd": 360,
+            "billed_monthly": 504,
+            "billed_monthly_usd": 504
           },
           "5": {
             "plan": "Ultimate",
-            "annual_native": 599,
-            "annual_usd_eq": 599,
-            "monthly_billing_annual_native": 839,
-            "monthly_billing_annual_usd_eq": 839,
             "billed_seats": 5,
-            "formula": "5 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 599,
+            "billed_yearly_usd": 599,
+            "billed_monthly": 839,
+            "billed_monthly_usd": 839
           },
           "10": {
             "plan": "Ultimate",
-            "annual_native": 1199,
-            "annual_usd_eq": 1199,
-            "monthly_billing_annual_native": 1679,
-            "monthly_billing_annual_usd_eq": 1679,
             "billed_seats": 10,
-            "formula": "10 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 1199,
+            "billed_yearly_usd": 1199,
+            "billed_monthly": 1679,
+            "billed_monthly_usd": 1679
           },
           "25": {
             "plan": "Ultimate",
-            "annual_native": 2997,
-            "annual_usd_eq": 2997,
-            "monthly_billing_annual_native": 4197,
-            "monthly_billing_annual_usd_eq": 4197,
             "billed_seats": 25,
-            "formula": "25 seats × $9.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
+            "billed_yearly": 2997,
+            "billed_yearly_usd": 2997,
+            "billed_monthly": 4197,
+            "billed_monthly_usd": 4197
           }
         }
       }
@@ -2946,22 +2214,17 @@
       "name": "Jibble",
       "maker": "Jibble Group",
       "is_own_product": false,
-      "best_for": "Best $0 biometric shift kiosk",
       "currency": "USD",
-      "checked_at": "2026-12-18",
-      "official_pricing_url": "https://www.jibble.io/pricing",
-      "website_url": "https://www.jibble.io",
-      "fairspecs_alternatives_url": "https://fairspecs.com/time-tracking/alternatives/jibble/",
-      "free_tier_available": true,
+      "checked_at": "2026-12-21",
+      "price_source": "https://www.jibble.io/",
+      "price_note": "Paid prices are press-reported (Nov 2026). Jibble does not publish them",
+      "fairspecs_url": "https://fairspecs.com/time-tracking/alternatives/jibble/",
+      "free_plan": true,
       "free_max_users": null,
-      "free_limits": "Unlimited users forever. Web, desktop, mobile & kiosk clock-in, facial recognition, basic GPS (up to 2 geofences), Slack/Teams/QuickBooks sync.",
-      "entry_paid_plan": "Premium",
-      "entry_annual_per_seat": 4.49,
-      "entry_monthly_per_seat": 5.99,
-      "min_paid_seats": 1,
+      "free_limits": "Unlimited users. Web, phone and kiosk clock-in, face recognition, GPS with 2 geofences, screenshots, offline phone tracking, 1 work schedule and 1 manager.",
       "monitoring_level": "opt-in",
-      "monitoring_note": "Facial recognition kiosk check-in, geofencing, and optional live GPS/screenshots aimed at shift & field crews.",
-      "offline_sync": true,
+      "monitoring_note": "Face recognition, GPS and screenshots are available on the free plan. Live location tracking is on Ultimate.",
+      "offline": true,
       "eu_hosting": false,
       "open_source": false,
       "platforms": [
@@ -2970,264 +2233,99 @@
         "macOS",
         "iOS",
         "Android",
-        "Shared Kiosk tablet"
+        "Chrome extension",
+        "Kiosk tablet"
       ],
-      "gotchas": [
-        "Public website hides localized pricing behind account signup in several regions — confirm your exact in-app checkout rate before budgeting.",
-        "Built for payroll attendance rather than agency billing: lacks client invoicing workflows and fixed-fee profitability tracking.",
-        "Free tier caps geofenced locations at 2 sites, withholds multi-level approvals/PTO accruals, and puts API/SSO on Enterprise."
+      "limits": [
+        "Jibble does not publish its paid prices. The figures here come from a November 2026 article by a competitor, so confirm them in the app.",
+        "It is built for attendance and payroll hours. We could not confirm which plan includes client invoicing.",
+        "The free plan has 2 geofences, 1 work schedule and 1 manager."
       ],
-      "tiers": [
+      "plans": [
         {
           "name": "Premium",
-          "annual_per_seat": 4.49,
-          "monthly_per_seat": 5.99,
+          "per_seat_month_billed_yearly": 4.49,
+          "per_seat_month_billed_monthly": 5.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
-            "basic",
-            "billable",
-            "invoicing"
-          ],
-          "limits": [
-            "Regional rates vary and are partly gated behind signup — verify checkout price",
-            "Built for attendance/payroll hours rather than agency client invoicing"
-          ],
-          "highlights": [
-            "Unlimited geofences, work schedules, admins, and manager approvals",
-            "PTO/leave accruals, group management, and biometric kiosk clock-ins"
+          "covers": [
+            "basic"
           ]
         },
         {
           "name": "Ultimate",
-          "annual_per_seat": 7.99,
-          "monthly_per_seat": 10.99,
+          "per_seat_month_billed_yearly": 7.99,
+          "per_seat_month_billed_monthly": 10.99,
           "min_seats": 1,
           "max_users": null,
-          "covers_needs": [
-            "basic",
-            "billable",
-            "invoicing",
-            "budgets"
-          ],
-          "limits": [
-            "SAML SSO, audit logs, and full API access require custom Enterprise pricing",
-            "Monthly billing adds +38% ($10.99/mo vs $7.99 annual)"
-          ],
-          "highlights": [
-            "Live GPS location tracking and custom per-user permissions",
-            "Advanced overtime & attendance reporting plus priority support"
+          "covers": [
+            "basic"
           ]
         }
       ],
-      "scenarios": {
+      "yearly_cost": {
         "basic": {
           "1": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 1,
-            "formula": "Free plan covers 1 seat for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "3": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 3,
-            "formula": "Free plan covers 3 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "5": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 5,
-            "formula": "Free plan covers 5 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "10": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 10,
-            "formula": "Free plan covers 10 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           },
           "25": {
             "plan": "Free",
-            "annual_native": 0,
-            "annual_usd_eq": 0,
-            "monthly_billing_annual_native": 0,
-            "monthly_billing_annual_usd_eq": 0,
             "billed_seats": 25,
-            "formula": "Free plan covers 25 seats for this need",
-            "note": "No free user limit"
+            "billed_yearly": 0,
+            "billed_yearly_usd": 0,
+            "billed_monthly": 0,
+            "billed_monthly_usd": 0
           }
         },
         "billable": {
-          "1": {
-            "plan": "Premium",
-            "annual_native": 54,
-            "annual_usd_eq": 54,
-            "monthly_billing_annual_native": 72,
-            "monthly_billing_annual_usd_eq": 72,
-            "billed_seats": 1,
-            "formula": "1 seat × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Premium",
-            "annual_native": 162,
-            "annual_usd_eq": 162,
-            "monthly_billing_annual_native": 216,
-            "monthly_billing_annual_usd_eq": 216,
-            "billed_seats": 3,
-            "formula": "3 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Premium",
-            "annual_native": 269,
-            "annual_usd_eq": 269,
-            "monthly_billing_annual_native": 359,
-            "monthly_billing_annual_usd_eq": 359,
-            "billed_seats": 5,
-            "formula": "5 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Premium",
-            "annual_native": 539,
-            "annual_usd_eq": 539,
-            "monthly_billing_annual_native": 719,
-            "monthly_billing_annual_usd_eq": 719,
-            "billed_seats": 10,
-            "formula": "10 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Premium",
-            "annual_native": 1347,
-            "annual_usd_eq": 1347,
-            "monthly_billing_annual_native": 1797,
-            "monthly_billing_annual_usd_eq": 1797,
-            "billed_seats": 25,
-            "formula": "25 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         },
         "invoicing": {
-          "1": {
-            "plan": "Premium",
-            "annual_native": 54,
-            "annual_usd_eq": 54,
-            "monthly_billing_annual_native": 72,
-            "monthly_billing_annual_usd_eq": 72,
-            "billed_seats": 1,
-            "formula": "1 seat × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Premium",
-            "annual_native": 162,
-            "annual_usd_eq": 162,
-            "monthly_billing_annual_native": 216,
-            "monthly_billing_annual_usd_eq": 216,
-            "billed_seats": 3,
-            "formula": "3 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Premium",
-            "annual_native": 269,
-            "annual_usd_eq": 269,
-            "monthly_billing_annual_native": 359,
-            "monthly_billing_annual_usd_eq": 359,
-            "billed_seats": 5,
-            "formula": "5 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Premium",
-            "annual_native": 539,
-            "annual_usd_eq": 539,
-            "monthly_billing_annual_native": 719,
-            "monthly_billing_annual_usd_eq": 719,
-            "billed_seats": 10,
-            "formula": "10 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Premium",
-            "annual_native": 1347,
-            "annual_usd_eq": 1347,
-            "monthly_billing_annual_native": 1797,
-            "monthly_billing_annual_usd_eq": 1797,
-            "billed_seats": 25,
-            "formula": "25 seats × $4.49/mo × 12 (Premium, annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         },
         "budgets": {
-          "1": {
-            "plan": "Ultimate",
-            "annual_native": 96,
-            "annual_usd_eq": 96,
-            "monthly_billing_annual_native": 132,
-            "monthly_billing_annual_usd_eq": 132,
-            "billed_seats": 1,
-            "formula": "1 seat × $7.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
-          },
-          "3": {
-            "plan": "Ultimate",
-            "annual_native": 288,
-            "annual_usd_eq": 288,
-            "monthly_billing_annual_native": 396,
-            "monthly_billing_annual_usd_eq": 396,
-            "billed_seats": 3,
-            "formula": "3 seats × $7.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
-          },
-          "5": {
-            "plan": "Ultimate",
-            "annual_native": 479,
-            "annual_usd_eq": 479,
-            "monthly_billing_annual_native": 659,
-            "monthly_billing_annual_usd_eq": 659,
-            "billed_seats": 5,
-            "formula": "5 seats × $7.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
-          },
-          "10": {
-            "plan": "Ultimate",
-            "annual_native": 959,
-            "annual_usd_eq": 959,
-            "monthly_billing_annual_native": 1319,
-            "monthly_billing_annual_usd_eq": 1319,
-            "billed_seats": 10,
-            "formula": "10 seats × $7.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
-          },
-          "25": {
-            "plan": "Ultimate",
-            "annual_native": 2397,
-            "annual_usd_eq": 2397,
-            "monthly_billing_annual_native": 3297,
-            "monthly_billing_annual_usd_eq": 3297,
-            "billed_seats": 25,
-            "formula": "25 seats × $7.99/mo × 12 (Ultimate, annual billing)",
-            "note": ""
-          }
+          "1": null,
+          "3": null,
+          "5": null,
+          "10": null,
+          "25": null
         }
       }
     }

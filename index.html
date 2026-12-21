@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>FairSpecs Open Pricing Dataset — Time Tracking (2026)</title>
-  <meta name="description" content="Open, machine-readable JSON & CSV pricing dataset for 11 time-tracking tools verified from official maker pages by FairSpecs.com." />
+  <title>Time tracking software prices (2026) | FairSpecs</title>
+  <meta name="description" content="Prices, free plan limits and yearly team costs of 11 time tracking tools as JSON and CSV, checked on 21 December 2026." />
   <link rel="canonical" href="https://fairspecs.com/time-tracking/" />
   <style>
     :root {
@@ -35,17 +35,17 @@
 <body>
   <div class="topbar"></div>
   <main class="wrap">
-    <p class="mono" style="font-size: 0.78rem; color: var(--accent); font-weight: 700; margin: 0 0 0.5rem;">OPEN DATASET · CC BY 4.0 · VERIFIED 18 DEC 2026</p>
-    <h1>FairSpecs Time-Tracking Pricing Dataset (2026)</h1>
+    <p class="mono" style="font-size: 0.78rem; color: var(--accent); font-weight: 700; margin: 0 0 0.5rem;">CC BY 4.0 · CHECKED 21 DEC 2026</p>
+    <h1>Time tracking software prices (2026)</h1>
     <p class="lead">
-      Machine-readable JSON and CSV data covering 11 time-tracking vendors — verified directly from official maker pricing pages by <a href="https://fairspecs.com/">FairSpecs.com</a>. Includes free-tier caps, paid seat minimums, tier ceilings, and 1-year team cost math.
+      What 11 time tracking tools cost, with free plan limits, seat minimums and the yearly bill by team size. Data from <a href="https://fairspecs.com/">FairSpecs.com</a>, as JSON and CSV.
     </p>
 
     <div class="actions">
-      <a class="btn btn-primary" href="https://fairspecs.com/time-tracking/">Open Interactive Calculator on FairSpecs.com →</a>
+      <a class="btn btn-primary" href="https://fairspecs.com/time-tracking/">Open the cost calculator</a>
       <a class="btn" href="./time-tracking-2026.json" download>Download JSON</a>
       <a class="btn" href="./time-tracking-2026.csv" download>Download CSV</a>
-      <a class="btn" href="https://fairspecs.com/time-tracking/guides/what-10-person-teams-actually-pay-2026/">Read 10-Seat Cost Audit</a>
+      <a class="btn" href="https://fairspecs.com/time-tracking/guides/what-10-person-teams-actually-pay-2026/">What a 10-person team pays</a>
     </div>
 
     <div class="card">
@@ -54,23 +54,23 @@
           <thead>
             <tr>
               <th>Tool</th>
-              <th>Free Cap</th>
-              <th>Entry Annual</th>
+              <th>Free plan</th>
+              <th>First paid plan</th>
               <th>10 Seats · Billable</th>
               <th>10 Seats · Invoicing</th>
-              <th>Top Pricing Catch</th>
-              <th>Verified Source</th>
+              <th>Worth knowing</th>
+              <th>Price source</th>
             </tr>
           </thead>
           <tbody id="rows">
-            <tr><td colspan="7" style="color: var(--muted);">Loading verified dataset…</td></tr>
+            <tr><td colspan="7" style="color: var(--muted);">Loading the data…</td></tr>
           </tbody>
         </table>
       </div>
     </div>
 
     <div class="meta">
-      <span>Published by <a href="https://fairspecs.com/">FairSpecs.com</a> · <a href="https://fairspecs.com/methodology/">Methodology</a> · <a href="https://fairspecs.com/disclosure/">Own-Product Disclosure</a></span>
+      <span>Published by <a href="https://fairspecs.com/">FairSpecs.com</a> · <a href="https://fairspecs.com/methodology/">Methodology</a> · <a href="https://fairspecs.com/disclosure/">Disclosure</a></span>
       <span>BaseHour is marked <strong>Our product</strong> everywhere it appears.</span>
     </div>
   </main>
@@ -80,23 +80,24 @@
       .then((r) => r.json())
       .then((data) => {
         const tbody = document.getElementById('rows');
-        const list = [...data.products].sort(
-          (a, b) => a.scenarios.invoicing['10'].annual_usd_eq - b.scenarios.invoicing['10'].annual_usd_eq
-        );
+        const ten = (p, need) => p.yearly_cost[need]['10'];
+        const order = (p) => (ten(p, 'invoicing') ? ten(p, 'invoicing').billed_yearly_usd : Infinity);
+        const list = [...data.products].sort((a, b) => (order(a) === order(b) ? 0 : order(a) - order(b)));
         tbody.innerHTML = list.map((p) => {
           const sym = p.currency === 'EUR' ? '€' : '$';
-          const freeTxt = p.free_tier_available
-            ? (p.free_max_users === null ? 'Unlimited' : `${p.free_max_users} user${p.free_max_users === 1 ? '' : 's'}`)
-            : (p.open_source ? '€0 self-host' : 'None');
-          const ownBadge = p.is_own_product ? '<span class="badge-own">Our product</span>' : '';
+          const free = p.free_plan
+            ? (p.free_max_users === null ? 'No user limit' : p.free_max_users + (p.free_max_users === 1 ? ' user' : ' users'))
+            : (p.open_source ? 'Self-hosted' : 'None');
+          const year = (c) => (c ? sym + c.billed_yearly.toLocaleString('en-US') + ' a year' : 'Not listed');
+          const own = p.is_own_product ? '<span class="badge-own">Our product</span>' : '';
           return `<tr>
-            <td><strong><a href="${p.fairspecs_alternatives_url}">${p.name}</a></strong>${ownBadge}</td>
-            <td class="mono">${freeTxt}</td>
-            <td class="mono">${sym}${p.entry_annual_per_seat}/mo</td>
-            <td class="mono"><strong>${sym}${p.scenarios.billable['10'].annual_native.toLocaleString('en-US')}/yr</strong></td>
-            <td class="mono"><strong>${sym}${p.scenarios.invoicing['10'].annual_native.toLocaleString('en-US')}/yr</strong></td>
-            <td style="max-width: 280px; color: #334155;">${p.gotchas[0]}</td>
-            <td><a href="${p.official_pricing_url}" target="_blank" rel="nofollow noopener">Maker page ↗</a><div class="mono" style="font-size:0.74rem;color:var(--muted);">${p.checked_at}</div></td>
+            <td><strong><a href="${p.fairspecs_url}">${p.name}</a></strong>${own}</td>
+            <td class="mono">${free}</td>
+            <td class="mono">${sym}${p.plans[0].per_seat_month_billed_yearly} a month${p.price_note ? '<div style="font-family:sans-serif;font-size:0.74rem;color:var(--muted);">' + p.price_note + '</div>' : ''}</td>
+            <td class="mono"><strong>${year(ten(p, 'billable'))}</strong></td>
+            <td class="mono"><strong>${year(ten(p, 'invoicing'))}</strong></td>
+            <td style="max-width: 280px; color: #334155;">${p.limits[0]}</td>
+            <td><a href="${p.price_source}" target="_blank" rel="nofollow noopener">Price page</a><div class="mono" style="font-size:0.74rem;color:var(--muted);">${p.checked_at}</div></td>
           </tr>`;
         }).join('');
       });
